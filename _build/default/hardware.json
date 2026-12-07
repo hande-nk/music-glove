@@ -23,7 +23,7 @@
         }
       },
       "cells": {
-        "$specify$867": {
+        "$specify$1054": {
           "hide_name": 1,
           "type": "$specify2",
           "parameters": {
@@ -359,7 +359,7 @@
         }
       },
       "cells": {
-        "$specify$867": {
+        "$specify$1054": {
           "hide_name": 1,
           "type": "$specify2",
           "parameters": {
@@ -430,7 +430,7 @@
         }
       },
       "cells": {
-        "$specify$867": {
+        "$specify$1054": {
           "hide_name": 1,
           "type": "$specify2",
           "parameters": {
@@ -2840,9 +2840,8 @@
     },
     "SB_DFFE": {
       "attributes": {
-        "blackbox": "00000000000000000000000000000001",
         "abc9_flop": "00000000000000000000000000000001",
-        "cells_not_processed": "00000000000000000000000000000001",
+        "blackbox": "00000000000000000000000000000001",
         "src": "/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_sim.v:303.1-347.10"
       },
       "ports": {
@@ -3919,9 +3918,8 @@
     },
     "SB_DFFSR": {
       "attributes": {
-        "blackbox": "00000000000000000000000000000001",
         "abc9_flop": "00000000000000000000000000000001",
-        "cells_not_processed": "00000000000000000000000000000001",
+        "blackbox": "00000000000000000000000000000001",
         "src": "/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_sim.v:350.1-397.10"
       },
       "ports": {
@@ -10133,7 +10131,7 @@
       "attributes": {
         "hdlname": "top",
         "top": "00000000000000000000000000000001",
-        "src": "top.sv:1.1-33.10"
+        "src": "top.sv:1.1-49.10"
       },
       "ports": {
         "button": {
@@ -10143,6 +10141,10 @@
         "sound": {
           "direction": "output",
           "bits": [ 3 ]
+        },
+        "speaker": {
+          "direction": "output",
+          "bits": [ 4 ]
         }
       },
       "cells": {
@@ -10154,7 +10156,7 @@
           },
           "attributes": {
             "cell_module_not_derived": "00000000000000000000000000000001",
-            "cell_src": "top.sv:21.13-25.2",
+            "cell_src": "top.sv:23.13-27.2",
             "module": "edge_detect",
             "module_hdlname": "edge_detect",
             "module_src": "edge_detect.sv:3.1-18.10"
@@ -10180,12 +10182,12 @@
             "Q": "output"
           },
           "connections": {
-            "C": [ 4 ],
-            "D": [ 5 ],
-            "Q": [ 6 ]
+            "C": [ 5 ],
+            "D": [ 6 ],
+            "Q": [ 7 ]
           }
         },
-        "edge_detect.prev_SB_LUT4_I3": {
+        "edge_detect.prev_SB_LUT4_I2": {
           "hide_name": 0,
           "type": "SB_LUT4",
           "parameters": {
@@ -10206,8 +10208,8 @@
             "I0": [ "0" ],
             "I1": [ "0" ],
             "I2": [ 7 ],
-            "I3": [ 6 ],
-            "O": [ 8 ]
+            "I3": [ 8 ],
+            "O": [ 9 ]
           }
         },
         "osc": {
@@ -10218,7 +10220,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:13.3-17.2"
+            "src": "top.sv:15.3-19.2"
           },
           "port_directions": {
             "CLKHF": "output",
@@ -10226,7 +10228,7 @@
             "CLKHFPU": "input"
           },
           "connections": {
-            "CLKHF": [ 4 ],
+            "CLKHF": [ 5 ],
             "CLKHFEN": [ "1" ],
             "CLKHFPU": [ "1" ]
           }
@@ -10251,9 +10253,9 @@
           "connections": {
             "I0": [ "0" ],
             "I1": [ "0" ],
-            "I2": [ 8 ],
+            "I2": [ 9 ],
             "I3": [ 3 ],
-            "O": [ 9 ]
+            "O": [ 10 ]
           }
         },
         "sound_SB_LUT4_O": {
@@ -10275,9 +10277,9 @@
           },
           "connections": {
             "I0": [ "0" ],
-            "I1": [ 10 ],
-            "I2": [ 11 ],
-            "I3": [ 12 ],
+            "I1": [ 11 ],
+            "I2": [ 12 ],
+            "I3": [ 13 ],
             "O": [ 3 ]
           }
         },
@@ -10299,11 +10301,11 @@
             "O": "output"
           },
           "connections": {
-            "I0": [ 13 ],
-            "I1": [ 14 ],
-            "I2": [ 15 ],
-            "I3": [ 16 ],
-            "O": [ 12 ]
+            "I0": [ 14 ],
+            "I1": [ 15 ],
+            "I2": [ 16 ],
+            "I3": [ 17 ],
+            "O": [ 13 ]
           }
         },
         "sound_SB_LUT4_O_I3_SB_LUT4_O_1": {
@@ -10324,10 +10326,10 @@
             "O": "output"
           },
           "connections": {
-            "I0": [ 17 ],
-            "I1": [ 18 ],
-            "I2": [ 19 ],
-            "I3": [ 20 ],
+            "I0": [ 18 ],
+            "I1": [ 19 ],
+            "I2": [ 20 ],
+            "I3": [ 21 ],
             "O": [ 11 ]
           }
         },
@@ -10349,11 +10351,11 @@
             "O": "output"
           },
           "connections": {
-            "I0": [ 21 ],
-            "I1": [ 22 ],
-            "I2": [ 23 ],
-            "I3": [ 24 ],
-            "O": [ 10 ]
+            "I0": [ 22 ],
+            "I1": [ 23 ],
+            "I2": [ 24 ],
+            "I3": [ 25 ],
+            "O": [ 12 ]
           }
         },
         "sound_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O": {
@@ -10374,11 +10376,11 @@
             "O": "output"
           },
           "connections": {
-            "I0": [ 25 ],
-            "I1": [ 26 ],
-            "I2": [ 27 ],
-            "I3": [ 28 ],
-            "O": [ 13 ]
+            "I0": [ 26 ],
+            "I1": [ 27 ],
+            "I2": [ 28 ],
+            "I3": [ 29 ],
+            "O": [ 16 ]
           }
         },
         "sound_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_1": {
@@ -10399,11 +10401,11 @@
             "O": "output"
           },
           "connections": {
-            "I0": [ 29 ],
-            "I1": [ 30 ],
-            "I2": [ 31 ],
-            "I3": [ 32 ],
-            "O": [ 15 ]
+            "I0": [ 30 ],
+            "I1": [ 31 ],
+            "I2": [ 32 ],
+            "I3": [ 33 ],
+            "O": [ 17 ]
           }
         },
         "sound_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_2": {
@@ -10424,11 +10426,11 @@
             "O": "output"
           },
           "connections": {
-            "I0": [ 33 ],
-            "I1": [ 34 ],
-            "I2": [ 35 ],
-            "I3": [ 36 ],
-            "O": [ 14 ]
+            "I0": [ 34 ],
+            "I1": [ 35 ],
+            "I2": [ 36 ],
+            "I3": [ 37 ],
+            "O": [ 15 ]
           }
         },
         "sound_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_3": {
@@ -10449,97 +10451,22 @@
             "O": "output"
           },
           "connections": {
-            "I0": [ 37 ],
-            "I1": [ 38 ],
-            "I2": [ 39 ],
-            "I3": [ 40 ],
-            "O": [ 16 ]
+            "I0": [ 38 ],
+            "I1": [ 39 ],
+            "I2": [ 40 ],
+            "I3": [ 41 ],
+            "O": [ 14 ]
           }
         },
-        "stretch_SB_DFFESS_Q": {
-          "hide_name": 0,
-          "type": "SB_DFFESS",
-          "parameters": {
-          },
-          "attributes": {
-            "always_ff": "00000000000000000000000000000001",
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:27.1-29.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
-          },
-          "port_directions": {
-            "C": "input",
-            "D": "input",
-            "E": "input",
-            "Q": "output",
-            "S": "input"
-          },
-          "connections": {
-            "C": [ 4 ],
-            "D": [ 41 ],
-            "E": [ 9 ],
-            "Q": [ 25 ],
-            "S": [ 8 ]
-          }
-        },
-        "stretch_SB_DFFESS_Q_1": {
-          "hide_name": 0,
-          "type": "SB_DFFESS",
-          "parameters": {
-          },
-          "attributes": {
-            "always_ff": "00000000000000000000000000000001",
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:27.1-29.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
-          },
-          "port_directions": {
-            "C": "input",
-            "D": "input",
-            "E": "input",
-            "Q": "output",
-            "S": "input"
-          },
-          "connections": {
-            "C": [ 4 ],
-            "D": [ 42 ],
-            "E": [ 9 ],
-            "Q": [ 26 ],
-            "S": [ 8 ]
-          }
-        },
-        "stretch_SB_DFFESS_Q_10": {
-          "hide_name": 0,
-          "type": "SB_DFFESS",
-          "parameters": {
-          },
-          "attributes": {
-            "always_ff": "00000000000000000000000000000001",
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:27.1-29.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
-          },
-          "port_directions": {
-            "C": "input",
-            "D": "input",
-            "E": "input",
-            "Q": "output",
-            "S": "input"
-          },
-          "connections": {
-            "C": [ 4 ],
-            "D": [ 43 ],
-            "E": [ 9 ],
-            "Q": [ 39 ],
-            "S": [ 8 ]
-          }
-        },
-        "stretch_SB_DFFESS_Q_10_D_SB_LUT4_O": {
+        "speaker_SB_LUT4_O": {
           "hide_name": 0,
           "type": "SB_LUT4",
           "parameters": {
-            "LUT_INIT": "0110100110010110"
+            "LUT_INIT": "1111000000000000"
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
+            "src": "/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:17.34-18.52"
           },
           "port_directions": {
             "I0": "input",
@@ -10550,10 +10477,110 @@
           },
           "connections": {
             "I0": [ "0" ],
-            "I1": [ 39 ],
+            "I1": [ "0" ],
+            "I2": [ 42 ],
+            "I3": [ 3 ],
+            "O": [ 4 ]
+          }
+        },
+        "stretch_SB_DFFESS_Q": {
+          "hide_name": 0,
+          "type": "SB_DFFESS",
+          "parameters": {
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:30.1-32.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "E": "input",
+            "Q": "output",
+            "S": "input"
+          },
+          "connections": {
+            "C": [ 5 ],
+            "D": [ 43 ],
+            "E": [ 10 ],
+            "Q": [ 38 ],
+            "S": [ 9 ]
+          }
+        },
+        "stretch_SB_DFFESS_Q_1": {
+          "hide_name": 0,
+          "type": "SB_DFFESS",
+          "parameters": {
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:30.1-32.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "E": "input",
+            "Q": "output",
+            "S": "input"
+          },
+          "connections": {
+            "C": [ 5 ],
+            "D": [ 44 ],
+            "E": [ 10 ],
+            "Q": [ 39 ],
+            "S": [ 9 ]
+          }
+        },
+        "stretch_SB_DFFESS_Q_10": {
+          "hide_name": 0,
+          "type": "SB_DFFESS",
+          "parameters": {
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:30.1-32.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "E": "input",
+            "Q": "output",
+            "S": "input"
+          },
+          "connections": {
+            "C": [ 5 ],
+            "D": [ 45 ],
+            "E": [ 10 ],
+            "Q": [ 32 ],
+            "S": [ 9 ]
+          }
+        },
+        "stretch_SB_DFFESS_Q_10_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ 32 ],
             "I2": [ "1" ],
-            "I3": [ 44 ],
-            "O": [ 43 ]
+            "I3": [ 46 ],
+            "O": [ 45 ]
           }
         },
         "stretch_SB_DFFESS_Q_10_D_SB_LUT4_O_I3_SB_CARRY_CO": {
@@ -10562,7 +10589,7 @@
           "parameters": {
           },
           "attributes": {
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
           },
           "port_directions": {
             "CI": "input",
@@ -10571,9 +10598,9 @@
             "I1": "input"
           },
           "connections": {
-            "CI": [ 45 ],
-            "CO": [ 44 ],
-            "I0": [ 40 ],
+            "CI": [ 47 ],
+            "CO": [ 46 ],
+            "I0": [ 33 ],
             "I1": [ "1" ]
           }
         },
@@ -10585,7 +10612,7 @@
           "attributes": {
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:27.1-29.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
+            "src": "top.sv:30.1-32.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
           },
           "port_directions": {
             "C": "input",
@@ -10595,11 +10622,11 @@
             "S": "input"
           },
           "connections": {
-            "C": [ 4 ],
-            "D": [ 46 ],
-            "E": [ 9 ],
-            "Q": [ 40 ],
-            "S": [ 8 ]
+            "C": [ 5 ],
+            "D": [ 48 ],
+            "E": [ 10 ],
+            "Q": [ 33 ],
+            "S": [ 9 ]
           }
         },
         "stretch_SB_DFFESS_Q_11_D_SB_LUT4_O": {
@@ -10610,78 +10637,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
-          },
-          "port_directions": {
-            "I0": "input",
-            "I1": "input",
-            "I2": "input",
-            "I3": "input",
-            "O": "output"
-          },
-          "connections": {
-            "I0": [ "0" ],
-            "I1": [ 40 ],
-            "I2": [ "1" ],
-            "I3": [ 45 ],
-            "O": [ 46 ]
-          }
-        },
-        "stretch_SB_DFFESS_Q_11_D_SB_LUT4_O_I3_SB_CARRY_CO": {
-          "hide_name": 0,
-          "type": "SB_CARRY",
-          "parameters": {
-          },
-          "attributes": {
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
-          },
-          "port_directions": {
-            "CI": "input",
-            "CO": "output",
-            "I0": "input",
-            "I1": "input"
-          },
-          "connections": {
-            "CI": [ 47 ],
-            "CO": [ 45 ],
-            "I0": [ 33 ],
-            "I1": [ "1" ]
-          }
-        },
-        "stretch_SB_DFFESS_Q_12": {
-          "hide_name": 0,
-          "type": "SB_DFFESS",
-          "parameters": {
-          },
-          "attributes": {
-            "always_ff": "00000000000000000000000000000001",
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:27.1-29.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
-          },
-          "port_directions": {
-            "C": "input",
-            "D": "input",
-            "E": "input",
-            "Q": "output",
-            "S": "input"
-          },
-          "connections": {
-            "C": [ 4 ],
-            "D": [ 48 ],
-            "E": [ 9 ],
-            "Q": [ 33 ],
-            "S": [ 8 ]
-          }
-        },
-        "stretch_SB_DFFESS_Q_12_D_SB_LUT4_O": {
-          "hide_name": 0,
-          "type": "SB_LUT4",
-          "parameters": {
-            "LUT_INIT": "0110100110010110"
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
           },
           "port_directions": {
             "I0": "input",
@@ -10698,13 +10654,13 @@
             "O": [ 48 ]
           }
         },
-        "stretch_SB_DFFESS_Q_12_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+        "stretch_SB_DFFESS_Q_11_D_SB_LUT4_O_I3_SB_CARRY_CO": {
           "hide_name": 0,
           "type": "SB_CARRY",
           "parameters": {
           },
           "attributes": {
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
           },
           "port_directions": {
             "CI": "input",
@@ -10719,7 +10675,7 @@
             "I1": [ "1" ]
           }
         },
-        "stretch_SB_DFFESS_Q_13": {
+        "stretch_SB_DFFESS_Q_12": {
           "hide_name": 0,
           "type": "SB_DFFESS",
           "parameters": {
@@ -10727,7 +10683,7 @@
           "attributes": {
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:27.1-29.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
+            "src": "top.sv:30.1-32.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
           },
           "port_directions": {
             "C": "input",
@@ -10737,14 +10693,14 @@
             "S": "input"
           },
           "connections": {
-            "C": [ 4 ],
+            "C": [ 5 ],
             "D": [ 50 ],
-            "E": [ 9 ],
+            "E": [ 10 ],
             "Q": [ 34 ],
-            "S": [ 8 ]
+            "S": [ 9 ]
           }
         },
-        "stretch_SB_DFFESS_Q_13_D_SB_LUT4_O": {
+        "stretch_SB_DFFESS_Q_12_D_SB_LUT4_O": {
           "hide_name": 0,
           "type": "SB_LUT4",
           "parameters": {
@@ -10752,7 +10708,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
           },
           "port_directions": {
             "I0": "input",
@@ -10769,13 +10725,13 @@
             "O": [ 50 ]
           }
         },
-        "stretch_SB_DFFESS_Q_13_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+        "stretch_SB_DFFESS_Q_12_D_SB_LUT4_O_I3_SB_CARRY_CO": {
           "hide_name": 0,
           "type": "SB_CARRY",
           "parameters": {
           },
           "attributes": {
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
           },
           "port_directions": {
             "CI": "input",
@@ -10790,7 +10746,7 @@
             "I1": [ "1" ]
           }
         },
-        "stretch_SB_DFFESS_Q_14": {
+        "stretch_SB_DFFESS_Q_13": {
           "hide_name": 0,
           "type": "SB_DFFESS",
           "parameters": {
@@ -10798,7 +10754,7 @@
           "attributes": {
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:27.1-29.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
+            "src": "top.sv:30.1-32.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
           },
           "port_directions": {
             "C": "input",
@@ -10808,14 +10764,14 @@
             "S": "input"
           },
           "connections": {
-            "C": [ 4 ],
+            "C": [ 5 ],
             "D": [ 52 ],
-            "E": [ 9 ],
+            "E": [ 10 ],
             "Q": [ 35 ],
-            "S": [ 8 ]
+            "S": [ 9 ]
           }
         },
-        "stretch_SB_DFFESS_Q_14_D_SB_LUT4_O": {
+        "stretch_SB_DFFESS_Q_13_D_SB_LUT4_O": {
           "hide_name": 0,
           "type": "SB_LUT4",
           "parameters": {
@@ -10823,7 +10779,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
           },
           "port_directions": {
             "I0": "input",
@@ -10840,13 +10796,13 @@
             "O": [ 52 ]
           }
         },
-        "stretch_SB_DFFESS_Q_14_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+        "stretch_SB_DFFESS_Q_13_D_SB_LUT4_O_I3_SB_CARRY_CO": {
           "hide_name": 0,
           "type": "SB_CARRY",
           "parameters": {
           },
           "attributes": {
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
           },
           "port_directions": {
             "CI": "input",
@@ -10861,7 +10817,7 @@
             "I1": [ "1" ]
           }
         },
-        "stretch_SB_DFFESS_Q_15": {
+        "stretch_SB_DFFESS_Q_14": {
           "hide_name": 0,
           "type": "SB_DFFESS",
           "parameters": {
@@ -10869,7 +10825,7 @@
           "attributes": {
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:27.1-29.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
+            "src": "top.sv:30.1-32.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
           },
           "port_directions": {
             "C": "input",
@@ -10879,14 +10835,14 @@
             "S": "input"
           },
           "connections": {
-            "C": [ 4 ],
+            "C": [ 5 ],
             "D": [ 54 ],
-            "E": [ 9 ],
+            "E": [ 10 ],
             "Q": [ 36 ],
-            "S": [ 8 ]
+            "S": [ 9 ]
           }
         },
-        "stretch_SB_DFFESS_Q_15_D_SB_LUT4_O": {
+        "stretch_SB_DFFESS_Q_14_D_SB_LUT4_O": {
           "hide_name": 0,
           "type": "SB_LUT4",
           "parameters": {
@@ -10894,7 +10850,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
           },
           "port_directions": {
             "I0": "input",
@@ -10911,13 +10867,13 @@
             "O": [ 54 ]
           }
         },
-        "stretch_SB_DFFESS_Q_15_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+        "stretch_SB_DFFESS_Q_14_D_SB_LUT4_O_I3_SB_CARRY_CO": {
           "hide_name": 0,
           "type": "SB_CARRY",
           "parameters": {
           },
           "attributes": {
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
           },
           "port_directions": {
             "CI": "input",
@@ -10928,7 +10884,78 @@
           "connections": {
             "CI": [ 55 ],
             "CO": [ 53 ],
-            "I0": [ 17 ],
+            "I0": [ 37 ],
+            "I1": [ "1" ]
+          }
+        },
+        "stretch_SB_DFFESS_Q_15": {
+          "hide_name": 0,
+          "type": "SB_DFFESS",
+          "parameters": {
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:30.1-32.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "E": "input",
+            "Q": "output",
+            "S": "input"
+          },
+          "connections": {
+            "C": [ 5 ],
+            "D": [ 56 ],
+            "E": [ 10 ],
+            "Q": [ 37 ],
+            "S": [ 9 ]
+          }
+        },
+        "stretch_SB_DFFESS_Q_15_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ 37 ],
+            "I2": [ "1" ],
+            "I3": [ 55 ],
+            "O": [ 56 ]
+          }
+        },
+        "stretch_SB_DFFESS_Q_15_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+          "hide_name": 0,
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 57 ],
+            "CO": [ 55 ],
+            "I0": [ 22 ],
             "I1": [ "1" ]
           }
         },
@@ -10940,7 +10967,7 @@
           "attributes": {
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:27.1-29.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
+            "src": "top.sv:30.1-32.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
           },
           "port_directions": {
             "C": "input",
@@ -10950,11 +10977,11 @@
             "S": "input"
           },
           "connections": {
-            "C": [ 4 ],
-            "D": [ 56 ],
-            "E": [ 9 ],
-            "Q": [ 17 ],
-            "S": [ 8 ]
+            "C": [ 5 ],
+            "D": [ 58 ],
+            "E": [ 10 ],
+            "Q": [ 22 ],
+            "S": [ 9 ]
           }
         },
         "stretch_SB_DFFESS_Q_16_D_SB_LUT4_O": {
@@ -10965,433 +10992,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
-          },
-          "port_directions": {
-            "I0": "input",
-            "I1": "input",
-            "I2": "input",
-            "I3": "input",
-            "O": "output"
-          },
-          "connections": {
-            "I0": [ "0" ],
-            "I1": [ 17 ],
-            "I2": [ "1" ],
-            "I3": [ 55 ],
-            "O": [ 56 ]
-          }
-        },
-        "stretch_SB_DFFESS_Q_16_D_SB_LUT4_O_I3_SB_CARRY_CO": {
-          "hide_name": 0,
-          "type": "SB_CARRY",
-          "parameters": {
-          },
-          "attributes": {
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
-          },
-          "port_directions": {
-            "CI": "input",
-            "CO": "output",
-            "I0": "input",
-            "I1": "input"
-          },
-          "connections": {
-            "CI": [ 57 ],
-            "CO": [ 55 ],
-            "I0": [ 18 ],
-            "I1": [ "1" ]
-          }
-        },
-        "stretch_SB_DFFESS_Q_17": {
-          "hide_name": 0,
-          "type": "SB_DFFESS",
-          "parameters": {
-          },
-          "attributes": {
-            "always_ff": "00000000000000000000000000000001",
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:27.1-29.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
-          },
-          "port_directions": {
-            "C": "input",
-            "D": "input",
-            "E": "input",
-            "Q": "output",
-            "S": "input"
-          },
-          "connections": {
-            "C": [ 4 ],
-            "D": [ 58 ],
-            "E": [ 9 ],
-            "Q": [ 18 ],
-            "S": [ 8 ]
-          }
-        },
-        "stretch_SB_DFFESS_Q_17_D_SB_LUT4_O": {
-          "hide_name": 0,
-          "type": "SB_LUT4",
-          "parameters": {
-            "LUT_INIT": "0110100110010110"
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
-          },
-          "port_directions": {
-            "I0": "input",
-            "I1": "input",
-            "I2": "input",
-            "I3": "input",
-            "O": "output"
-          },
-          "connections": {
-            "I0": [ "0" ],
-            "I1": [ 18 ],
-            "I2": [ "1" ],
-            "I3": [ 57 ],
-            "O": [ 58 ]
-          }
-        },
-        "stretch_SB_DFFESS_Q_17_D_SB_LUT4_O_I3_SB_CARRY_CO": {
-          "hide_name": 0,
-          "type": "SB_CARRY",
-          "parameters": {
-          },
-          "attributes": {
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
-          },
-          "port_directions": {
-            "CI": "input",
-            "CO": "output",
-            "I0": "input",
-            "I1": "input"
-          },
-          "connections": {
-            "CI": [ 59 ],
-            "CO": [ 57 ],
-            "I0": [ 19 ],
-            "I1": [ "1" ]
-          }
-        },
-        "stretch_SB_DFFESS_Q_18": {
-          "hide_name": 0,
-          "type": "SB_DFFESS",
-          "parameters": {
-          },
-          "attributes": {
-            "always_ff": "00000000000000000000000000000001",
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:27.1-29.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
-          },
-          "port_directions": {
-            "C": "input",
-            "D": "input",
-            "E": "input",
-            "Q": "output",
-            "S": "input"
-          },
-          "connections": {
-            "C": [ 4 ],
-            "D": [ 60 ],
-            "E": [ 9 ],
-            "Q": [ 19 ],
-            "S": [ 8 ]
-          }
-        },
-        "stretch_SB_DFFESS_Q_18_D_SB_LUT4_O": {
-          "hide_name": 0,
-          "type": "SB_LUT4",
-          "parameters": {
-            "LUT_INIT": "0110100110010110"
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
-          },
-          "port_directions": {
-            "I0": "input",
-            "I1": "input",
-            "I2": "input",
-            "I3": "input",
-            "O": "output"
-          },
-          "connections": {
-            "I0": [ "0" ],
-            "I1": [ 19 ],
-            "I2": [ "1" ],
-            "I3": [ 59 ],
-            "O": [ 60 ]
-          }
-        },
-        "stretch_SB_DFFESS_Q_18_D_SB_LUT4_O_I3_SB_CARRY_CO": {
-          "hide_name": 0,
-          "type": "SB_CARRY",
-          "parameters": {
-          },
-          "attributes": {
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
-          },
-          "port_directions": {
-            "CI": "input",
-            "CO": "output",
-            "I0": "input",
-            "I1": "input"
-          },
-          "connections": {
-            "CI": [ 61 ],
-            "CO": [ 59 ],
-            "I0": [ 20 ],
-            "I1": [ "1" ]
-          }
-        },
-        "stretch_SB_DFFESS_Q_19": {
-          "hide_name": 0,
-          "type": "SB_DFFESS",
-          "parameters": {
-          },
-          "attributes": {
-            "always_ff": "00000000000000000000000000000001",
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:27.1-29.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
-          },
-          "port_directions": {
-            "C": "input",
-            "D": "input",
-            "E": "input",
-            "Q": "output",
-            "S": "input"
-          },
-          "connections": {
-            "C": [ 4 ],
-            "D": [ 62 ],
-            "E": [ 9 ],
-            "Q": [ 20 ],
-            "S": [ 8 ]
-          }
-        },
-        "stretch_SB_DFFESS_Q_19_D_SB_LUT4_O": {
-          "hide_name": 0,
-          "type": "SB_LUT4",
-          "parameters": {
-            "LUT_INIT": "0110100110010110"
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
-          },
-          "port_directions": {
-            "I0": "input",
-            "I1": "input",
-            "I2": "input",
-            "I3": "input",
-            "O": "output"
-          },
-          "connections": {
-            "I0": [ "0" ],
-            "I1": [ 20 ],
-            "I2": [ "1" ],
-            "I3": [ 61 ],
-            "O": [ 62 ]
-          }
-        },
-        "stretch_SB_DFFESS_Q_19_D_SB_LUT4_O_I3_SB_CARRY_CO": {
-          "hide_name": 0,
-          "type": "SB_CARRY",
-          "parameters": {
-          },
-          "attributes": {
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
-          },
-          "port_directions": {
-            "CI": "input",
-            "CO": "output",
-            "I0": "input",
-            "I1": "input"
-          },
-          "connections": {
-            "CI": [ 63 ],
-            "CO": [ 61 ],
-            "I0": [ 21 ],
-            "I1": [ "1" ]
-          }
-        },
-        "stretch_SB_DFFESS_Q_1_D_SB_LUT4_O": {
-          "hide_name": 0,
-          "type": "SB_LUT4",
-          "parameters": {
-            "LUT_INIT": "0110100110010110"
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
-          },
-          "port_directions": {
-            "I0": "input",
-            "I1": "input",
-            "I2": "input",
-            "I3": "input",
-            "O": "output"
-          },
-          "connections": {
-            "I0": [ "0" ],
-            "I1": [ 26 ],
-            "I2": [ "1" ],
-            "I3": [ 64 ],
-            "O": [ 42 ]
-          }
-        },
-        "stretch_SB_DFFESS_Q_1_D_SB_LUT4_O_I3_SB_CARRY_CO": {
-          "hide_name": 0,
-          "type": "SB_CARRY",
-          "parameters": {
-          },
-          "attributes": {
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
-          },
-          "port_directions": {
-            "CI": "input",
-            "CO": "output",
-            "I0": "input",
-            "I1": "input"
-          },
-          "connections": {
-            "CI": [ 65 ],
-            "CO": [ 64 ],
-            "I0": [ 27 ],
-            "I1": [ "1" ]
-          }
-        },
-        "stretch_SB_DFFESS_Q_2": {
-          "hide_name": 0,
-          "type": "SB_DFFESS",
-          "parameters": {
-          },
-          "attributes": {
-            "always_ff": "00000000000000000000000000000001",
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:27.1-29.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
-          },
-          "port_directions": {
-            "C": "input",
-            "D": "input",
-            "E": "input",
-            "Q": "output",
-            "S": "input"
-          },
-          "connections": {
-            "C": [ 4 ],
-            "D": [ 66 ],
-            "E": [ 9 ],
-            "Q": [ 27 ],
-            "S": [ 8 ]
-          }
-        },
-        "stretch_SB_DFFESS_Q_20": {
-          "hide_name": 0,
-          "type": "SB_DFFESS",
-          "parameters": {
-          },
-          "attributes": {
-            "always_ff": "00000000000000000000000000000001",
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:27.1-29.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
-          },
-          "port_directions": {
-            "C": "input",
-            "D": "input",
-            "E": "input",
-            "Q": "output",
-            "S": "input"
-          },
-          "connections": {
-            "C": [ 4 ],
-            "D": [ 67 ],
-            "E": [ 9 ],
-            "Q": [ 21 ],
-            "S": [ 8 ]
-          }
-        },
-        "stretch_SB_DFFESS_Q_20_D_SB_LUT4_O": {
-          "hide_name": 0,
-          "type": "SB_LUT4",
-          "parameters": {
-            "LUT_INIT": "0110100110010110"
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
-          },
-          "port_directions": {
-            "I0": "input",
-            "I1": "input",
-            "I2": "input",
-            "I3": "input",
-            "O": "output"
-          },
-          "connections": {
-            "I0": [ "0" ],
-            "I1": [ 21 ],
-            "I2": [ "1" ],
-            "I3": [ 63 ],
-            "O": [ 67 ]
-          }
-        },
-        "stretch_SB_DFFESS_Q_20_D_SB_LUT4_O_I3_SB_CARRY_CO": {
-          "hide_name": 0,
-          "type": "SB_CARRY",
-          "parameters": {
-          },
-          "attributes": {
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
-          },
-          "port_directions": {
-            "CI": "input",
-            "CO": "output",
-            "I0": "input",
-            "I1": "input"
-          },
-          "connections": {
-            "CI": [ 68 ],
-            "CO": [ 63 ],
-            "I0": [ 22 ],
-            "I1": [ "1" ]
-          }
-        },
-        "stretch_SB_DFFESS_Q_21": {
-          "hide_name": 0,
-          "type": "SB_DFFESS",
-          "parameters": {
-          },
-          "attributes": {
-            "always_ff": "00000000000000000000000000000001",
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:27.1-29.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
-          },
-          "port_directions": {
-            "C": "input",
-            "D": "input",
-            "E": "input",
-            "Q": "output",
-            "S": "input"
-          },
-          "connections": {
-            "C": [ 4 ],
-            "D": [ 69 ],
-            "E": [ 9 ],
-            "Q": [ 22 ],
-            "S": [ 8 ]
-          }
-        },
-        "stretch_SB_DFFESS_Q_21_D_SB_LUT4_O": {
-          "hide_name": 0,
-          "type": "SB_LUT4",
-          "parameters": {
-            "LUT_INIT": "0110100110010110"
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
           },
           "port_directions": {
             "I0": "input",
@@ -11404,17 +11005,17 @@
             "I0": [ "0" ],
             "I1": [ 22 ],
             "I2": [ "1" ],
-            "I3": [ 68 ],
-            "O": [ 69 ]
+            "I3": [ 57 ],
+            "O": [ 58 ]
           }
         },
-        "stretch_SB_DFFESS_Q_21_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+        "stretch_SB_DFFESS_Q_16_D_SB_LUT4_O_I3_SB_CARRY_CO": {
           "hide_name": 0,
           "type": "SB_CARRY",
           "parameters": {
           },
           "attributes": {
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
           },
           "port_directions": {
             "CI": "input",
@@ -11423,13 +11024,13 @@
             "I1": "input"
           },
           "connections": {
-            "CI": [ 24 ],
-            "CO": [ 68 ],
+            "CI": [ 59 ],
+            "CO": [ 57 ],
             "I0": [ 23 ],
             "I1": [ "1" ]
           }
         },
-        "stretch_SB_DFFESS_Q_22": {
+        "stretch_SB_DFFESS_Q_17": {
           "hide_name": 0,
           "type": "SB_DFFESS",
           "parameters": {
@@ -11437,7 +11038,7 @@
           "attributes": {
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:27.1-29.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
+            "src": "top.sv:30.1-32.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
           },
           "port_directions": {
             "C": "input",
@@ -11447,14 +11048,14 @@
             "S": "input"
           },
           "connections": {
-            "C": [ 4 ],
-            "D": [ 70 ],
-            "E": [ 9 ],
+            "C": [ 5 ],
+            "D": [ 60 ],
+            "E": [ 10 ],
             "Q": [ 23 ],
-            "S": [ 8 ]
+            "S": [ 9 ]
           }
         },
-        "stretch_SB_DFFESS_Q_22_D_SB_LUT4_O": {
+        "stretch_SB_DFFESS_Q_17_D_SB_LUT4_O": {
           "hide_name": 0,
           "type": "SB_LUT4",
           "parameters": {
@@ -11462,7 +11063,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
           },
           "port_directions": {
             "I0": "input",
@@ -11475,8 +11076,434 @@
             "I0": [ "0" ],
             "I1": [ 23 ],
             "I2": [ "1" ],
-            "I3": [ 24 ],
-            "O": [ 70 ]
+            "I3": [ 59 ],
+            "O": [ 60 ]
+          }
+        },
+        "stretch_SB_DFFESS_Q_17_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+          "hide_name": 0,
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 61 ],
+            "CO": [ 59 ],
+            "I0": [ 24 ],
+            "I1": [ "1" ]
+          }
+        },
+        "stretch_SB_DFFESS_Q_18": {
+          "hide_name": 0,
+          "type": "SB_DFFESS",
+          "parameters": {
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:30.1-32.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "E": "input",
+            "Q": "output",
+            "S": "input"
+          },
+          "connections": {
+            "C": [ 5 ],
+            "D": [ 62 ],
+            "E": [ 10 ],
+            "Q": [ 24 ],
+            "S": [ 9 ]
+          }
+        },
+        "stretch_SB_DFFESS_Q_18_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ 24 ],
+            "I2": [ "1" ],
+            "I3": [ 61 ],
+            "O": [ 62 ]
+          }
+        },
+        "stretch_SB_DFFESS_Q_18_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+          "hide_name": 0,
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 63 ],
+            "CO": [ 61 ],
+            "I0": [ 25 ],
+            "I1": [ "1" ]
+          }
+        },
+        "stretch_SB_DFFESS_Q_19": {
+          "hide_name": 0,
+          "type": "SB_DFFESS",
+          "parameters": {
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:30.1-32.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "E": "input",
+            "Q": "output",
+            "S": "input"
+          },
+          "connections": {
+            "C": [ 5 ],
+            "D": [ 64 ],
+            "E": [ 10 ],
+            "Q": [ 25 ],
+            "S": [ 9 ]
+          }
+        },
+        "stretch_SB_DFFESS_Q_19_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ 25 ],
+            "I2": [ "1" ],
+            "I3": [ 63 ],
+            "O": [ 64 ]
+          }
+        },
+        "stretch_SB_DFFESS_Q_19_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+          "hide_name": 0,
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 65 ],
+            "CO": [ 63 ],
+            "I0": [ 18 ],
+            "I1": [ "1" ]
+          }
+        },
+        "stretch_SB_DFFESS_Q_1_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ 39 ],
+            "I2": [ "1" ],
+            "I3": [ 66 ],
+            "O": [ 44 ]
+          }
+        },
+        "stretch_SB_DFFESS_Q_1_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+          "hide_name": 0,
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 67 ],
+            "CO": [ 66 ],
+            "I0": [ 40 ],
+            "I1": [ "1" ]
+          }
+        },
+        "stretch_SB_DFFESS_Q_2": {
+          "hide_name": 0,
+          "type": "SB_DFFESS",
+          "parameters": {
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:30.1-32.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "E": "input",
+            "Q": "output",
+            "S": "input"
+          },
+          "connections": {
+            "C": [ 5 ],
+            "D": [ 68 ],
+            "E": [ 10 ],
+            "Q": [ 40 ],
+            "S": [ 9 ]
+          }
+        },
+        "stretch_SB_DFFESS_Q_20": {
+          "hide_name": 0,
+          "type": "SB_DFFESS",
+          "parameters": {
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:30.1-32.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "E": "input",
+            "Q": "output",
+            "S": "input"
+          },
+          "connections": {
+            "C": [ 5 ],
+            "D": [ 69 ],
+            "E": [ 10 ],
+            "Q": [ 18 ],
+            "S": [ 9 ]
+          }
+        },
+        "stretch_SB_DFFESS_Q_20_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ 18 ],
+            "I2": [ "1" ],
+            "I3": [ 65 ],
+            "O": [ 69 ]
+          }
+        },
+        "stretch_SB_DFFESS_Q_20_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+          "hide_name": 0,
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 70 ],
+            "CO": [ 65 ],
+            "I0": [ 19 ],
+            "I1": [ "1" ]
+          }
+        },
+        "stretch_SB_DFFESS_Q_21": {
+          "hide_name": 0,
+          "type": "SB_DFFESS",
+          "parameters": {
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:30.1-32.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "E": "input",
+            "Q": "output",
+            "S": "input"
+          },
+          "connections": {
+            "C": [ 5 ],
+            "D": [ 71 ],
+            "E": [ 10 ],
+            "Q": [ 19 ],
+            "S": [ 9 ]
+          }
+        },
+        "stretch_SB_DFFESS_Q_21_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ 19 ],
+            "I2": [ "1" ],
+            "I3": [ 70 ],
+            "O": [ 71 ]
+          }
+        },
+        "stretch_SB_DFFESS_Q_21_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+          "hide_name": 0,
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 21 ],
+            "CO": [ 70 ],
+            "I0": [ 20 ],
+            "I1": [ "1" ]
+          }
+        },
+        "stretch_SB_DFFESS_Q_22": {
+          "hide_name": 0,
+          "type": "SB_DFFESS",
+          "parameters": {
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:30.1-32.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "E": "input",
+            "Q": "output",
+            "S": "input"
+          },
+          "connections": {
+            "C": [ 5 ],
+            "D": [ 72 ],
+            "E": [ 10 ],
+            "Q": [ 20 ],
+            "S": [ 9 ]
+          }
+        },
+        "stretch_SB_DFFESS_Q_22_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ 20 ],
+            "I2": [ "1" ],
+            "I3": [ 21 ],
+            "O": [ 72 ]
           }
         },
         "stretch_SB_DFFESS_Q_23": {
@@ -11487,7 +11514,7 @@
           "attributes": {
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:27.1-29.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
+            "src": "top.sv:30.1-32.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
           },
           "port_directions": {
             "C": "input",
@@ -11497,11 +11524,11 @@
             "S": "input"
           },
           "connections": {
-            "C": [ 4 ],
-            "D": [ 71 ],
-            "E": [ 9 ],
-            "Q": [ 24 ],
-            "S": [ 8 ]
+            "C": [ 5 ],
+            "D": [ 73 ],
+            "E": [ 10 ],
+            "Q": [ 21 ],
+            "S": [ 9 ]
           }
         },
         "stretch_SB_DFFESS_Q_23_D_SB_LUT4_O": {
@@ -11525,8 +11552,8 @@
             "I0": [ "0" ],
             "I1": [ "0" ],
             "I2": [ "0" ],
-            "I3": [ 24 ],
-            "O": [ 71 ]
+            "I3": [ 21 ],
+            "O": [ 73 ]
           }
         },
         "stretch_SB_DFFESS_Q_2_D_SB_LUT4_O": {
@@ -11537,7 +11564,220 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ 40 ],
+            "I2": [ "1" ],
+            "I3": [ 67 ],
+            "O": [ 68 ]
+          }
+        },
+        "stretch_SB_DFFESS_Q_2_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+          "hide_name": 0,
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 74 ],
+            "CO": [ 67 ],
+            "I0": [ 41 ],
+            "I1": [ "1" ]
+          }
+        },
+        "stretch_SB_DFFESS_Q_3": {
+          "hide_name": 0,
+          "type": "SB_DFFESS",
+          "parameters": {
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:30.1-32.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "E": "input",
+            "Q": "output",
+            "S": "input"
+          },
+          "connections": {
+            "C": [ 5 ],
+            "D": [ 75 ],
+            "E": [ 10 ],
+            "Q": [ 41 ],
+            "S": [ 9 ]
+          }
+        },
+        "stretch_SB_DFFESS_Q_3_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ 41 ],
+            "I2": [ "1" ],
+            "I3": [ 74 ],
+            "O": [ 75 ]
+          }
+        },
+        "stretch_SB_DFFESS_Q_3_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+          "hide_name": 0,
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 76 ],
+            "CO": [ 74 ],
+            "I0": [ 26 ],
+            "I1": [ "1" ]
+          }
+        },
+        "stretch_SB_DFFESS_Q_4": {
+          "hide_name": 0,
+          "type": "SB_DFFESS",
+          "parameters": {
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:30.1-32.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "E": "input",
+            "Q": "output",
+            "S": "input"
+          },
+          "connections": {
+            "C": [ 5 ],
+            "D": [ 77 ],
+            "E": [ 10 ],
+            "Q": [ 26 ],
+            "S": [ 9 ]
+          }
+        },
+        "stretch_SB_DFFESS_Q_4_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ 26 ],
+            "I2": [ "1" ],
+            "I3": [ 76 ],
+            "O": [ 77 ]
+          }
+        },
+        "stretch_SB_DFFESS_Q_4_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+          "hide_name": 0,
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 78 ],
+            "CO": [ 76 ],
+            "I0": [ 27 ],
+            "I1": [ "1" ]
+          }
+        },
+        "stretch_SB_DFFESS_Q_5": {
+          "hide_name": 0,
+          "type": "SB_DFFESS",
+          "parameters": {
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:30.1-32.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "E": "input",
+            "Q": "output",
+            "S": "input"
+          },
+          "connections": {
+            "C": [ 5 ],
+            "D": [ 79 ],
+            "E": [ 10 ],
+            "Q": [ 27 ],
+            "S": [ 9 ]
+          }
+        },
+        "stretch_SB_DFFESS_Q_5_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
           },
           "port_directions": {
             "I0": "input",
@@ -11550,17 +11790,17 @@
             "I0": [ "0" ],
             "I1": [ 27 ],
             "I2": [ "1" ],
-            "I3": [ 65 ],
-            "O": [ 66 ]
+            "I3": [ 78 ],
+            "O": [ 79 ]
           }
         },
-        "stretch_SB_DFFESS_Q_2_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+        "stretch_SB_DFFESS_Q_5_D_SB_LUT4_O_I3_SB_CARRY_CO": {
           "hide_name": 0,
           "type": "SB_CARRY",
           "parameters": {
           },
           "attributes": {
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
           },
           "port_directions": {
             "CI": "input",
@@ -11569,13 +11809,13 @@
             "I1": "input"
           },
           "connections": {
-            "CI": [ 72 ],
-            "CO": [ 65 ],
+            "CI": [ 80 ],
+            "CO": [ 78 ],
             "I0": [ 28 ],
             "I1": [ "1" ]
           }
         },
-        "stretch_SB_DFFESS_Q_3": {
+        "stretch_SB_DFFESS_Q_6": {
           "hide_name": 0,
           "type": "SB_DFFESS",
           "parameters": {
@@ -11583,7 +11823,7 @@
           "attributes": {
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:27.1-29.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
+            "src": "top.sv:30.1-32.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
           },
           "port_directions": {
             "C": "input",
@@ -11593,14 +11833,14 @@
             "S": "input"
           },
           "connections": {
-            "C": [ 4 ],
-            "D": [ 73 ],
-            "E": [ 9 ],
+            "C": [ 5 ],
+            "D": [ 81 ],
+            "E": [ 10 ],
             "Q": [ 28 ],
-            "S": [ 8 ]
+            "S": [ 9 ]
           }
         },
-        "stretch_SB_DFFESS_Q_3_D_SB_LUT4_O": {
+        "stretch_SB_DFFESS_Q_6_D_SB_LUT4_O": {
           "hide_name": 0,
           "type": "SB_LUT4",
           "parameters": {
@@ -11608,7 +11848,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
           },
           "port_directions": {
             "I0": "input",
@@ -11621,17 +11861,17 @@
             "I0": [ "0" ],
             "I1": [ 28 ],
             "I2": [ "1" ],
-            "I3": [ 72 ],
-            "O": [ 73 ]
+            "I3": [ 80 ],
+            "O": [ 81 ]
           }
         },
-        "stretch_SB_DFFESS_Q_3_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+        "stretch_SB_DFFESS_Q_6_D_SB_LUT4_O_I3_SB_CARRY_CO": {
           "hide_name": 0,
           "type": "SB_CARRY",
           "parameters": {
           },
           "attributes": {
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
           },
           "port_directions": {
             "CI": "input",
@@ -11640,13 +11880,13 @@
             "I1": "input"
           },
           "connections": {
-            "CI": [ 74 ],
-            "CO": [ 72 ],
+            "CI": [ 82 ],
+            "CO": [ 80 ],
             "I0": [ 29 ],
             "I1": [ "1" ]
           }
         },
-        "stretch_SB_DFFESS_Q_4": {
+        "stretch_SB_DFFESS_Q_7": {
           "hide_name": 0,
           "type": "SB_DFFESS",
           "parameters": {
@@ -11654,7 +11894,7 @@
           "attributes": {
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:27.1-29.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
+            "src": "top.sv:30.1-32.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
           },
           "port_directions": {
             "C": "input",
@@ -11664,14 +11904,14 @@
             "S": "input"
           },
           "connections": {
-            "C": [ 4 ],
-            "D": [ 75 ],
-            "E": [ 9 ],
+            "C": [ 5 ],
+            "D": [ 83 ],
+            "E": [ 10 ],
             "Q": [ 29 ],
-            "S": [ 8 ]
+            "S": [ 9 ]
           }
         },
-        "stretch_SB_DFFESS_Q_4_D_SB_LUT4_O": {
+        "stretch_SB_DFFESS_Q_7_D_SB_LUT4_O": {
           "hide_name": 0,
           "type": "SB_LUT4",
           "parameters": {
@@ -11679,7 +11919,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
           },
           "port_directions": {
             "I0": "input",
@@ -11692,17 +11932,17 @@
             "I0": [ "0" ],
             "I1": [ 29 ],
             "I2": [ "1" ],
-            "I3": [ 74 ],
-            "O": [ 75 ]
+            "I3": [ 82 ],
+            "O": [ 83 ]
           }
         },
-        "stretch_SB_DFFESS_Q_4_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+        "stretch_SB_DFFESS_Q_7_D_SB_LUT4_O_I3_SB_CARRY_CO": {
           "hide_name": 0,
           "type": "SB_CARRY",
           "parameters": {
           },
           "attributes": {
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
           },
           "port_directions": {
             "CI": "input",
@@ -11711,13 +11951,13 @@
             "I1": "input"
           },
           "connections": {
-            "CI": [ 76 ],
-            "CO": [ 74 ],
+            "CI": [ 84 ],
+            "CO": [ 82 ],
             "I0": [ 30 ],
             "I1": [ "1" ]
           }
         },
-        "stretch_SB_DFFESS_Q_5": {
+        "stretch_SB_DFFESS_Q_8": {
           "hide_name": 0,
           "type": "SB_DFFESS",
           "parameters": {
@@ -11725,7 +11965,7 @@
           "attributes": {
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:27.1-29.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
+            "src": "top.sv:30.1-32.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
           },
           "port_directions": {
             "C": "input",
@@ -11735,14 +11975,14 @@
             "S": "input"
           },
           "connections": {
-            "C": [ 4 ],
-            "D": [ 77 ],
-            "E": [ 9 ],
+            "C": [ 5 ],
+            "D": [ 85 ],
+            "E": [ 10 ],
             "Q": [ 30 ],
-            "S": [ 8 ]
+            "S": [ 9 ]
           }
         },
-        "stretch_SB_DFFESS_Q_5_D_SB_LUT4_O": {
+        "stretch_SB_DFFESS_Q_8_D_SB_LUT4_O": {
           "hide_name": 0,
           "type": "SB_LUT4",
           "parameters": {
@@ -11750,7 +11990,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
           },
           "port_directions": {
             "I0": "input",
@@ -11763,17 +12003,17 @@
             "I0": [ "0" ],
             "I1": [ 30 ],
             "I2": [ "1" ],
-            "I3": [ 76 ],
-            "O": [ 77 ]
+            "I3": [ 84 ],
+            "O": [ 85 ]
           }
         },
-        "stretch_SB_DFFESS_Q_5_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+        "stretch_SB_DFFESS_Q_8_D_SB_LUT4_O_I3_SB_CARRY_CO": {
           "hide_name": 0,
           "type": "SB_CARRY",
           "parameters": {
           },
           "attributes": {
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
           },
           "port_directions": {
             "CI": "input",
@@ -11782,13 +12022,13 @@
             "I1": "input"
           },
           "connections": {
-            "CI": [ 78 ],
-            "CO": [ 76 ],
+            "CI": [ 86 ],
+            "CO": [ 84 ],
             "I0": [ 31 ],
             "I1": [ "1" ]
           }
         },
-        "stretch_SB_DFFESS_Q_6": {
+        "stretch_SB_DFFESS_Q_9": {
           "hide_name": 0,
           "type": "SB_DFFESS",
           "parameters": {
@@ -11796,7 +12036,7 @@
           "attributes": {
             "always_ff": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:27.1-29.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
+            "src": "top.sv:30.1-32.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
           },
           "port_directions": {
             "C": "input",
@@ -11806,14 +12046,14 @@
             "S": "input"
           },
           "connections": {
-            "C": [ 4 ],
-            "D": [ 79 ],
-            "E": [ 9 ],
+            "C": [ 5 ],
+            "D": [ 87 ],
+            "E": [ 10 ],
             "Q": [ 31 ],
-            "S": [ 8 ]
+            "S": [ 9 ]
           }
         },
-        "stretch_SB_DFFESS_Q_6_D_SB_LUT4_O": {
+        "stretch_SB_DFFESS_Q_9_D_SB_LUT4_O": {
           "hide_name": 0,
           "type": "SB_LUT4",
           "parameters": {
@@ -11821,7 +12061,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
           },
           "port_directions": {
             "I0": "input",
@@ -11834,17 +12074,17 @@
             "I0": [ "0" ],
             "I1": [ 31 ],
             "I2": [ "1" ],
-            "I3": [ 78 ],
-            "O": [ 79 ]
+            "I3": [ 86 ],
+            "O": [ 87 ]
           }
         },
-        "stretch_SB_DFFESS_Q_6_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+        "stretch_SB_DFFESS_Q_9_D_SB_LUT4_O_I3_SB_CARRY_CO": {
           "hide_name": 0,
           "type": "SB_CARRY",
           "parameters": {
           },
           "attributes": {
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
           },
           "port_directions": {
             "CI": "input",
@@ -11853,38 +12093,13 @@
             "I1": "input"
           },
           "connections": {
-            "CI": [ 80 ],
-            "CO": [ 78 ],
+            "CI": [ 46 ],
+            "CO": [ 86 ],
             "I0": [ 32 ],
             "I1": [ "1" ]
           }
         },
-        "stretch_SB_DFFESS_Q_7": {
-          "hide_name": 0,
-          "type": "SB_DFFESS",
-          "parameters": {
-          },
-          "attributes": {
-            "always_ff": "00000000000000000000000000000001",
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:27.1-29.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
-          },
-          "port_directions": {
-            "C": "input",
-            "D": "input",
-            "E": "input",
-            "Q": "output",
-            "S": "input"
-          },
-          "connections": {
-            "C": [ 4 ],
-            "D": [ 81 ],
-            "E": [ 9 ],
-            "Q": [ 32 ],
-            "S": [ 8 ]
-          }
-        },
-        "stretch_SB_DFFESS_Q_7_D_SB_LUT4_O": {
+        "stretch_SB_DFFESS_Q_D_SB_LUT4_O": {
           "hide_name": 0,
           "type": "SB_LUT4",
           "parameters": {
@@ -11892,149 +12107,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
-          },
-          "port_directions": {
-            "I0": "input",
-            "I1": "input",
-            "I2": "input",
-            "I3": "input",
-            "O": "output"
-          },
-          "connections": {
-            "I0": [ "0" ],
-            "I1": [ 32 ],
-            "I2": [ "1" ],
-            "I3": [ 80 ],
-            "O": [ 81 ]
-          }
-        },
-        "stretch_SB_DFFESS_Q_7_D_SB_LUT4_O_I3_SB_CARRY_CO": {
-          "hide_name": 0,
-          "type": "SB_CARRY",
-          "parameters": {
-          },
-          "attributes": {
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
-          },
-          "port_directions": {
-            "CI": "input",
-            "CO": "output",
-            "I0": "input",
-            "I1": "input"
-          },
-          "connections": {
-            "CI": [ 82 ],
-            "CO": [ 80 ],
-            "I0": [ 37 ],
-            "I1": [ "1" ]
-          }
-        },
-        "stretch_SB_DFFESS_Q_8": {
-          "hide_name": 0,
-          "type": "SB_DFFESS",
-          "parameters": {
-          },
-          "attributes": {
-            "always_ff": "00000000000000000000000000000001",
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:27.1-29.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
-          },
-          "port_directions": {
-            "C": "input",
-            "D": "input",
-            "E": "input",
-            "Q": "output",
-            "S": "input"
-          },
-          "connections": {
-            "C": [ 4 ],
-            "D": [ 83 ],
-            "E": [ 9 ],
-            "Q": [ 37 ],
-            "S": [ 8 ]
-          }
-        },
-        "stretch_SB_DFFESS_Q_8_D_SB_LUT4_O": {
-          "hide_name": 0,
-          "type": "SB_LUT4",
-          "parameters": {
-            "LUT_INIT": "0110100110010110"
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
-          },
-          "port_directions": {
-            "I0": "input",
-            "I1": "input",
-            "I2": "input",
-            "I3": "input",
-            "O": "output"
-          },
-          "connections": {
-            "I0": [ "0" ],
-            "I1": [ 37 ],
-            "I2": [ "1" ],
-            "I3": [ 82 ],
-            "O": [ 83 ]
-          }
-        },
-        "stretch_SB_DFFESS_Q_8_D_SB_LUT4_O_I3_SB_CARRY_CO": {
-          "hide_name": 0,
-          "type": "SB_CARRY",
-          "parameters": {
-          },
-          "attributes": {
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
-          },
-          "port_directions": {
-            "CI": "input",
-            "CO": "output",
-            "I0": "input",
-            "I1": "input"
-          },
-          "connections": {
-            "CI": [ 84 ],
-            "CO": [ 82 ],
-            "I0": [ 38 ],
-            "I1": [ "1" ]
-          }
-        },
-        "stretch_SB_DFFESS_Q_9": {
-          "hide_name": 0,
-          "type": "SB_DFFESS",
-          "parameters": {
-          },
-          "attributes": {
-            "always_ff": "00000000000000000000000000000001",
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:27.1-29.51|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:25.66-25.119"
-          },
-          "port_directions": {
-            "C": "input",
-            "D": "input",
-            "E": "input",
-            "Q": "output",
-            "S": "input"
-          },
-          "connections": {
-            "C": [ 4 ],
-            "D": [ 85 ],
-            "E": [ 9 ],
-            "Q": [ 38 ],
-            "S": [ 8 ]
-          }
-        },
-        "stretch_SB_DFFESS_Q_9_D_SB_LUT4_O": {
-          "hide_name": 0,
-          "type": "SB_LUT4",
-          "parameters": {
-            "LUT_INIT": "0110100110010110"
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
           },
           "port_directions": {
             "I0": "input",
@@ -12047,54 +12120,8 @@
             "I0": [ "0" ],
             "I1": [ 38 ],
             "I2": [ "1" ],
-            "I3": [ 84 ],
-            "O": [ 85 ]
-          }
-        },
-        "stretch_SB_DFFESS_Q_9_D_SB_LUT4_O_I3_SB_CARRY_CO": {
-          "hide_name": 0,
-          "type": "SB_CARRY",
-          "parameters": {
-          },
-          "attributes": {
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
-          },
-          "port_directions": {
-            "CI": "input",
-            "CO": "output",
-            "I0": "input",
-            "I1": "input"
-          },
-          "connections": {
-            "CI": [ 44 ],
-            "CO": [ 84 ],
-            "I0": [ 39 ],
-            "I1": [ "1" ]
-          }
-        },
-        "stretch_SB_DFFESS_Q_D_SB_LUT4_O": {
-          "hide_name": 0,
-          "type": "SB_LUT4",
-          "parameters": {
-            "LUT_INIT": "0110100110010110"
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
-          },
-          "port_directions": {
-            "I0": "input",
-            "I1": "input",
-            "I2": "input",
-            "I3": "input",
-            "O": "output"
-          },
-          "connections": {
-            "I0": [ "0" ],
-            "I1": [ 25 ],
-            "I2": [ "1" ],
-            "I3": [ 86 ],
-            "O": [ 41 ]
+            "I3": [ 88 ],
+            "O": [ 43 ]
           }
         },
         "stretch_SB_DFFESS_Q_D_SB_LUT4_O_I3_SB_CARRY_CO": {
@@ -12103,7 +12130,7 @@
           "parameters": {
           },
           "attributes": {
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
           },
           "port_directions": {
             "CI": "input",
@@ -12112,9 +12139,9 @@
             "I1": "input"
           },
           "connections": {
-            "CI": [ 64 ],
-            "CO": [ 86 ],
-            "I0": [ 26 ],
+            "CI": [ 66 ],
+            "CO": [ 88 ],
+            "I0": [ 39 ],
             "I1": [ "1" ]
           }
         },
@@ -12126,7 +12153,7 @@
           },
           "attributes": {
             "cell_module_not_derived": "00000000000000000000000000000001",
-            "cell_src": "top.sv:19.6-19.45",
+            "cell_src": "top.sv:21.6-21.45",
             "module": "sync",
             "module_hdlname": "sync",
             "module_src": "sync.sv:3.1-16.10"
@@ -12152,9 +12179,9 @@
             "Q": "output"
           },
           "connections": {
-            "C": [ 4 ],
-            "D": [ 87 ],
-            "Q": [ 7 ]
+            "C": [ 5 ],
+            "D": [ 89 ],
+            "Q": [ 8 ]
           }
         },
         "sync.out_SB_LUT4_I3": {
@@ -12178,8 +12205,8 @@
             "I0": [ "0" ],
             "I1": [ "0" ],
             "I2": [ "0" ],
-            "I3": [ 7 ],
-            "O": [ 5 ]
+            "I3": [ 8 ],
+            "O": [ 6 ]
           }
         },
         "sync.temp_SB_DFF_Q": {
@@ -12198,9 +12225,1244 @@
             "Q": "output"
           },
           "connections": {
-            "C": [ 4 ],
+            "C": [ 5 ],
             "D": [ 2 ],
-            "Q": [ 87 ]
+            "Q": [ 89 ]
+          }
+        },
+        "tone_SB_DFFE_Q": {
+          "hide_name": 0,
+          "type": "SB_DFFE",
+          "parameters": {
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:39.1-44.25|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:5.57-5.103"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "E": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "C": [ 5 ],
+            "D": [ 90 ],
+            "E": [ 91 ],
+            "Q": [ 42 ]
+          }
+        },
+        "tone_SB_DFFE_Q_E_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "1000000000000000"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ 92 ],
+            "I1": [ 93 ],
+            "I2": [ 94 ],
+            "I3": [ 95 ],
+            "O": [ 91 ]
+          }
+        },
+        "tone_SB_DFFE_Q_E_SB_LUT4_O_I3_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0100000000000000"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ 96 ],
+            "I1": [ 97 ],
+            "I2": [ 98 ],
+            "I3": [ 99 ],
+            "O": [ 94 ]
+          }
+        },
+        "tone_SB_DFFE_Q_E_SB_LUT4_O_I3_SB_LUT4_O_1": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0000000000000010"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ 100 ],
+            "I1": [ 101 ],
+            "I2": [ 102 ],
+            "I3": [ 103 ],
+            "O": [ 95 ]
+          }
+        },
+        "tone_SB_DFFE_Q_E_SB_LUT4_O_I3_SB_LUT4_O_2": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0000000000100000"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ 104 ],
+            "I1": [ 105 ],
+            "I2": [ 106 ],
+            "I3": [ 107 ],
+            "O": [ 92 ]
+          }
+        },
+        "tone_SB_DFFE_Q_E_SB_LUT4_O_I3_SB_LUT4_O_3": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0000000001000000"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ 108 ],
+            "I1": [ 109 ],
+            "I2": [ 110 ],
+            "I3": [ 111 ],
+            "O": [ 93 ]
+          }
+        },
+        "tone_SB_LUT4_I3": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0000000011111111"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:12.34-13.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ "0" ],
+            "I2": [ "0" ],
+            "I3": [ 42 ],
+            "O": [ 90 ]
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q": {
+          "hide_name": 0,
+          "type": "SB_DFFSR",
+          "parameters": {
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:39.1-44.25|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:19.59-19.105"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 5 ],
+            "D": [ 112 ],
+            "Q": [ 108 ],
+            "R": [ 91 ]
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_1": {
+          "hide_name": 0,
+          "type": "SB_DFFSR",
+          "parameters": {
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:39.1-44.25|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:19.59-19.105"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 5 ],
+            "D": [ 113 ],
+            "Q": [ 109 ],
+            "R": [ 91 ]
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_10": {
+          "hide_name": 0,
+          "type": "SB_DFFSR",
+          "parameters": {
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:39.1-44.25|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:19.59-19.105"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 5 ],
+            "D": [ 114 ],
+            "Q": [ 102 ],
+            "R": [ 91 ]
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_10_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:44.13-44.24|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ "0" ],
+            "I2": [ 102 ],
+            "I3": [ 115 ],
+            "O": [ 114 ]
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_10_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+          "hide_name": 0,
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.sv:44.13-44.24|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 116 ],
+            "CO": [ 115 ],
+            "I0": [ "0" ],
+            "I1": [ 103 ]
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_11": {
+          "hide_name": 0,
+          "type": "SB_DFFSR",
+          "parameters": {
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:39.1-44.25|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:19.59-19.105"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 5 ],
+            "D": [ 117 ],
+            "Q": [ 103 ],
+            "R": [ 91 ]
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_11_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:44.13-44.24|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ "0" ],
+            "I2": [ 103 ],
+            "I3": [ 116 ],
+            "O": [ 117 ]
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_11_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+          "hide_name": 0,
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.sv:44.13-44.24|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 118 ],
+            "CO": [ 116 ],
+            "I0": [ "0" ],
+            "I1": [ 96 ]
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_12": {
+          "hide_name": 0,
+          "type": "SB_DFFSR",
+          "parameters": {
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:39.1-44.25|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:19.59-19.105"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 5 ],
+            "D": [ 119 ],
+            "Q": [ 96 ],
+            "R": [ 91 ]
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_12_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:44.13-44.24|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ "0" ],
+            "I2": [ 96 ],
+            "I3": [ 118 ],
+            "O": [ 119 ]
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_12_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+          "hide_name": 0,
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.sv:44.13-44.24|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 120 ],
+            "CO": [ 118 ],
+            "I0": [ "0" ],
+            "I1": [ 97 ]
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_13": {
+          "hide_name": 0,
+          "type": "SB_DFFSR",
+          "parameters": {
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:39.1-44.25|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:19.59-19.105"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 5 ],
+            "D": [ 121 ],
+            "Q": [ 97 ],
+            "R": [ 91 ]
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_13_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:44.13-44.24|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ "0" ],
+            "I2": [ 97 ],
+            "I3": [ 120 ],
+            "O": [ 121 ]
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_13_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+          "hide_name": 0,
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.sv:44.13-44.24|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 99 ],
+            "CO": [ 120 ],
+            "I0": [ "0" ],
+            "I1": [ 98 ]
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_14": {
+          "hide_name": 0,
+          "type": "SB_DFFSR",
+          "parameters": {
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:39.1-44.25|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:19.59-19.105"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 5 ],
+            "D": [ 122 ],
+            "Q": [ 98 ],
+            "R": [ 91 ]
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_14_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:44.13-44.24|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ "0" ],
+            "I2": [ 98 ],
+            "I3": [ 99 ],
+            "O": [ 122 ]
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_15": {
+          "hide_name": 0,
+          "type": "SB_DFFSR",
+          "parameters": {
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:39.1-44.25|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:19.59-19.105"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 5 ],
+            "D": [ 123 ],
+            "Q": [ 99 ],
+            "R": [ 91 ]
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_15_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0000000011111111"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:12.34-13.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ "0" ],
+            "I2": [ "0" ],
+            "I3": [ 99 ],
+            "O": [ 123 ]
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_1_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:44.13-44.24|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ "0" ],
+            "I2": [ 109 ],
+            "I3": [ 124 ],
+            "O": [ 113 ]
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_1_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+          "hide_name": 0,
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.sv:44.13-44.24|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 125 ],
+            "CO": [ 124 ],
+            "I0": [ "0" ],
+            "I1": [ 110 ]
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_2": {
+          "hide_name": 0,
+          "type": "SB_DFFSR",
+          "parameters": {
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:39.1-44.25|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:19.59-19.105"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 5 ],
+            "D": [ 126 ],
+            "Q": [ 110 ],
+            "R": [ 91 ]
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_2_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:44.13-44.24|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ "0" ],
+            "I2": [ 110 ],
+            "I3": [ 125 ],
+            "O": [ 126 ]
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_2_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+          "hide_name": 0,
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.sv:44.13-44.24|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 127 ],
+            "CO": [ 125 ],
+            "I0": [ "0" ],
+            "I1": [ 111 ]
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_3": {
+          "hide_name": 0,
+          "type": "SB_DFFSR",
+          "parameters": {
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:39.1-44.25|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:19.59-19.105"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 5 ],
+            "D": [ 128 ],
+            "Q": [ 111 ],
+            "R": [ 91 ]
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_3_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:44.13-44.24|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ "0" ],
+            "I2": [ 111 ],
+            "I3": [ 127 ],
+            "O": [ 128 ]
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_3_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+          "hide_name": 0,
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.sv:44.13-44.24|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 129 ],
+            "CO": [ 127 ],
+            "I0": [ "0" ],
+            "I1": [ 104 ]
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_4": {
+          "hide_name": 0,
+          "type": "SB_DFFSR",
+          "parameters": {
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:39.1-44.25|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:19.59-19.105"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 5 ],
+            "D": [ 130 ],
+            "Q": [ 104 ],
+            "R": [ 91 ]
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_4_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:44.13-44.24|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ "0" ],
+            "I2": [ 104 ],
+            "I3": [ 129 ],
+            "O": [ 130 ]
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_4_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+          "hide_name": 0,
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.sv:44.13-44.24|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 131 ],
+            "CO": [ 129 ],
+            "I0": [ "0" ],
+            "I1": [ 105 ]
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_5": {
+          "hide_name": 0,
+          "type": "SB_DFFSR",
+          "parameters": {
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:39.1-44.25|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:19.59-19.105"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 5 ],
+            "D": [ 132 ],
+            "Q": [ 105 ],
+            "R": [ 91 ]
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_5_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:44.13-44.24|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ "0" ],
+            "I2": [ 105 ],
+            "I3": [ 131 ],
+            "O": [ 132 ]
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_5_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+          "hide_name": 0,
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.sv:44.13-44.24|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 133 ],
+            "CO": [ 131 ],
+            "I0": [ "0" ],
+            "I1": [ 106 ]
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_6": {
+          "hide_name": 0,
+          "type": "SB_DFFSR",
+          "parameters": {
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:39.1-44.25|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:19.59-19.105"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 5 ],
+            "D": [ 134 ],
+            "Q": [ 106 ],
+            "R": [ 91 ]
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_6_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:44.13-44.24|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ "0" ],
+            "I2": [ 106 ],
+            "I3": [ 133 ],
+            "O": [ 134 ]
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_6_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+          "hide_name": 0,
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.sv:44.13-44.24|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 135 ],
+            "CO": [ 133 ],
+            "I0": [ "0" ],
+            "I1": [ 107 ]
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_7": {
+          "hide_name": 0,
+          "type": "SB_DFFSR",
+          "parameters": {
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:39.1-44.25|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:19.59-19.105"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 5 ],
+            "D": [ 136 ],
+            "Q": [ 107 ],
+            "R": [ 91 ]
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_7_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:44.13-44.24|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ "0" ],
+            "I2": [ 107 ],
+            "I3": [ 135 ],
+            "O": [ 136 ]
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_7_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+          "hide_name": 0,
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.sv:44.13-44.24|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 137 ],
+            "CO": [ 135 ],
+            "I0": [ "0" ],
+            "I1": [ 100 ]
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_8": {
+          "hide_name": 0,
+          "type": "SB_DFFSR",
+          "parameters": {
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:39.1-44.25|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:19.59-19.105"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 5 ],
+            "D": [ 138 ],
+            "Q": [ 100 ],
+            "R": [ 91 ]
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_8_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:44.13-44.24|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ "0" ],
+            "I2": [ 100 ],
+            "I3": [ 137 ],
+            "O": [ 138 ]
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_8_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+          "hide_name": 0,
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.sv:44.13-44.24|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 139 ],
+            "CO": [ 137 ],
+            "I0": [ "0" ],
+            "I1": [ 101 ]
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_9": {
+          "hide_name": 0,
+          "type": "SB_DFFSR",
+          "parameters": {
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:39.1-44.25|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:19.59-19.105"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 5 ],
+            "D": [ 140 ],
+            "Q": [ 101 ],
+            "R": [ 91 ]
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_9_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:44.13-44.24|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ "0" ],
+            "I2": [ 101 ],
+            "I3": [ 139 ],
+            "O": [ 140 ]
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_9_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+          "hide_name": 0,
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.sv:44.13-44.24|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 115 ],
+            "CO": [ 139 ],
+            "I0": [ "0" ],
+            "I1": [ 102 ]
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_D_SB_LUT4_O": {
+          "hide_name": 0,
+          "type": "SB_LUT4",
+          "parameters": {
+            "LUT_INIT": "0110100110010110"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "top.sv:44.13-44.24|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:26.33-27.52"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input",
+            "O": "output"
+          },
+          "connections": {
+            "I0": [ "0" ],
+            "I1": [ "0" ],
+            "I2": [ 108 ],
+            "I3": [ 141 ],
+            "O": [ 112 ]
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_D_SB_LUT4_O_I3_SB_CARRY_CO": {
+          "hide_name": 0,
+          "type": "SB_CARRY",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "top.sv:44.13-44.24|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4"
+          },
+          "port_directions": {
+            "CI": "input",
+            "CO": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "CI": [ 124 ],
+            "CO": [ 141 ],
+            "I0": [ "0" ],
+            "I1": [ 109 ]
           }
         }
       },
@@ -12214,14 +13476,14 @@
         },
         "clk": {
           "hide_name": 0,
-          "bits": [ 4 ],
+          "bits": [ 5 ],
           "attributes": {
-            "src": "top.sv:6.7-6.10"
+            "src": "top.sv:7.7-7.10"
           }
         },
         "edge_detect.clk": {
           "hide_name": 0,
-          "bits": [ 4 ],
+          "bits": [ 5 ],
           "attributes": {
             "hdlname": "edge_detect clk",
             "src": "edge_detect.sv:4.17-4.20"
@@ -12229,7 +13491,7 @@
         },
         "edge_detect.prev": {
           "hide_name": 0,
-          "bits": [ 6 ],
+          "bits": [ 7 ],
           "attributes": {
             "hdlname": "edge_detect prev",
             "src": "edge_detect.sv:10.7-10.11"
@@ -12237,13 +13499,13 @@
         },
         "edge_detect.prev_SB_DFF_Q_D": {
           "hide_name": 0,
-          "bits": [ 5 ],
+          "bits": [ 6 ],
           "attributes": {
           }
         },
-        "edge_detect.prev_SB_LUT4_I3_O": {
+        "edge_detect.prev_SB_LUT4_I2_O": {
           "hide_name": 0,
-          "bits": [ 8, 3 ],
+          "bits": [ 9, 3 ],
           "attributes": {
             "force_downto": "00000000000000000000000000000001",
             "src": "/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:6.21-6.22"
@@ -12251,9 +13513,9 @@
         },
         "out": {
           "hide_name": 0,
-          "bits": [ 7 ],
+          "bits": [ 8 ],
           "attributes": {
-            "src": "top.sv:19.40-19.43"
+            "src": "top.sv:9.7-9.10"
           }
         },
         "sound": {
@@ -12265,13 +13527,13 @@
         },
         "sound_SB_LUT4_I3_O": {
           "hide_name": 0,
-          "bits": [ 9 ],
+          "bits": [ 10 ],
           "attributes": {
           }
         },
         "sound_SB_LUT4_O_I3": {
           "hide_name": 0,
-          "bits": [ 10, 11, 12 ],
+          "bits": [ 11, 12, 13 ],
           "attributes": {
             "force_downto": "00000000000000000000000000000001",
             "src": "/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:6.21-6.22"
@@ -12279,342 +13541,349 @@
         },
         "sound_SB_LUT4_O_I3_SB_LUT4_O_I3": {
           "hide_name": 0,
-          "bits": [ 13, 14, 15, 16 ],
+          "bits": [ 14, 15, 16, 17 ],
           "attributes": {
             "force_downto": "00000000000000000000000000000001",
             "src": "/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:6.21-6.22"
           }
         },
+        "speaker": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "top.sv:4.18-4.25"
+          }
+        },
         "stretch": {
           "hide_name": 0,
-          "bits": [ 24, 23, 22, 21, 20, 19, 18, 17, 36, 35, 34, 33, 40, 39, 38, 37, 32, 31, 30, 29, 28, 27, 26, 25 ],
+          "bits": [ 21, 20, 19, 18, 25, 24, 23, 22, 37, 36, 35, 34, 33, 32, 31, 30, 29, 28, 27, 26, 41, 40, 39, 38 ],
           "attributes": {
-            "src": "top.sv:8.14-8.21"
+            "src": "top.sv:10.14-10.21"
           }
         },
         "stretch_SB_DFFESS_Q_10_D": {
           "hide_name": 0,
-          "bits": [ 43 ],
+          "bits": [ 45 ],
           "attributes": {
           }
         },
         "stretch_SB_DFFESS_Q_10_D_SB_LUT4_O_I3": {
           "hide_name": 0,
-          "bits": [ 44 ],
+          "bits": [ 46 ],
           "attributes": {
             "abc9_carry": "00000000000000000000000000000001",
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
           }
         },
         "stretch_SB_DFFESS_Q_11_D": {
-          "hide_name": 0,
-          "bits": [ 46 ],
-          "attributes": {
-          }
-        },
-        "stretch_SB_DFFESS_Q_11_D_SB_LUT4_O_I3": {
-          "hide_name": 0,
-          "bits": [ 45 ],
-          "attributes": {
-            "abc9_carry": "00000000000000000000000000000001",
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
-          }
-        },
-        "stretch_SB_DFFESS_Q_12_D": {
           "hide_name": 0,
           "bits": [ 48 ],
           "attributes": {
           }
         },
-        "stretch_SB_DFFESS_Q_12_D_SB_LUT4_O_I3": {
+        "stretch_SB_DFFESS_Q_11_D_SB_LUT4_O_I3": {
           "hide_name": 0,
           "bits": [ 47 ],
           "attributes": {
             "abc9_carry": "00000000000000000000000000000001",
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
           }
         },
-        "stretch_SB_DFFESS_Q_13_D": {
+        "stretch_SB_DFFESS_Q_12_D": {
           "hide_name": 0,
           "bits": [ 50 ],
           "attributes": {
           }
         },
-        "stretch_SB_DFFESS_Q_13_D_SB_LUT4_O_I3": {
+        "stretch_SB_DFFESS_Q_12_D_SB_LUT4_O_I3": {
           "hide_name": 0,
           "bits": [ 49 ],
           "attributes": {
             "abc9_carry": "00000000000000000000000000000001",
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
           }
         },
-        "stretch_SB_DFFESS_Q_14_D": {
+        "stretch_SB_DFFESS_Q_13_D": {
           "hide_name": 0,
           "bits": [ 52 ],
           "attributes": {
           }
         },
-        "stretch_SB_DFFESS_Q_14_D_SB_LUT4_O_I3": {
+        "stretch_SB_DFFESS_Q_13_D_SB_LUT4_O_I3": {
           "hide_name": 0,
           "bits": [ 51 ],
           "attributes": {
             "abc9_carry": "00000000000000000000000000000001",
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
           }
         },
-        "stretch_SB_DFFESS_Q_15_D": {
+        "stretch_SB_DFFESS_Q_14_D": {
           "hide_name": 0,
           "bits": [ 54 ],
           "attributes": {
           }
         },
-        "stretch_SB_DFFESS_Q_15_D_SB_LUT4_O_I3": {
+        "stretch_SB_DFFESS_Q_14_D_SB_LUT4_O_I3": {
           "hide_name": 0,
           "bits": [ 53 ],
           "attributes": {
             "abc9_carry": "00000000000000000000000000000001",
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
           }
         },
-        "stretch_SB_DFFESS_Q_16_D": {
+        "stretch_SB_DFFESS_Q_15_D": {
           "hide_name": 0,
           "bits": [ 56 ],
           "attributes": {
           }
         },
-        "stretch_SB_DFFESS_Q_16_D_SB_LUT4_O_I3": {
+        "stretch_SB_DFFESS_Q_15_D_SB_LUT4_O_I3": {
           "hide_name": 0,
           "bits": [ 55 ],
           "attributes": {
             "abc9_carry": "00000000000000000000000000000001",
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
           }
         },
-        "stretch_SB_DFFESS_Q_17_D": {
+        "stretch_SB_DFFESS_Q_16_D": {
           "hide_name": 0,
           "bits": [ 58 ],
           "attributes": {
           }
         },
-        "stretch_SB_DFFESS_Q_17_D_SB_LUT4_O_I3": {
+        "stretch_SB_DFFESS_Q_16_D_SB_LUT4_O_I3": {
           "hide_name": 0,
           "bits": [ 57 ],
           "attributes": {
             "abc9_carry": "00000000000000000000000000000001",
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
           }
         },
-        "stretch_SB_DFFESS_Q_18_D": {
+        "stretch_SB_DFFESS_Q_17_D": {
           "hide_name": 0,
           "bits": [ 60 ],
           "attributes": {
           }
         },
-        "stretch_SB_DFFESS_Q_18_D_SB_LUT4_O_I3": {
+        "stretch_SB_DFFESS_Q_17_D_SB_LUT4_O_I3": {
           "hide_name": 0,
           "bits": [ 59 ],
           "attributes": {
             "abc9_carry": "00000000000000000000000000000001",
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
           }
         },
-        "stretch_SB_DFFESS_Q_19_D": {
+        "stretch_SB_DFFESS_Q_18_D": {
           "hide_name": 0,
           "bits": [ 62 ],
           "attributes": {
           }
         },
-        "stretch_SB_DFFESS_Q_19_D_SB_LUT4_O_I3": {
+        "stretch_SB_DFFESS_Q_18_D_SB_LUT4_O_I3": {
           "hide_name": 0,
           "bits": [ 61 ],
           "attributes": {
             "abc9_carry": "00000000000000000000000000000001",
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
+          }
+        },
+        "stretch_SB_DFFESS_Q_19_D": {
+          "hide_name": 0,
+          "bits": [ 64 ],
+          "attributes": {
+          }
+        },
+        "stretch_SB_DFFESS_Q_19_D_SB_LUT4_O_I3": {
+          "hide_name": 0,
+          "bits": [ 63 ],
+          "attributes": {
+            "abc9_carry": "00000000000000000000000000000001",
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
           }
         },
         "stretch_SB_DFFESS_Q_1_D": {
           "hide_name": 0,
-          "bits": [ 42 ],
+          "bits": [ 44 ],
           "attributes": {
           }
         },
         "stretch_SB_DFFESS_Q_1_D_SB_LUT4_O_I3": {
           "hide_name": 0,
-          "bits": [ 64 ],
+          "bits": [ 66 ],
           "attributes": {
             "abc9_carry": "00000000000000000000000000000001",
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
           }
         },
         "stretch_SB_DFFESS_Q_20_D": {
-          "hide_name": 0,
-          "bits": [ 67 ],
-          "attributes": {
-          }
-        },
-        "stretch_SB_DFFESS_Q_20_D_SB_LUT4_O_I3": {
-          "hide_name": 0,
-          "bits": [ 63 ],
-          "attributes": {
-            "abc9_carry": "00000000000000000000000000000001",
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
-          }
-        },
-        "stretch_SB_DFFESS_Q_21_D": {
           "hide_name": 0,
           "bits": [ 69 ],
           "attributes": {
           }
         },
-        "stretch_SB_DFFESS_Q_21_D_SB_LUT4_O_I3": {
+        "stretch_SB_DFFESS_Q_20_D_SB_LUT4_O_I3": {
           "hide_name": 0,
-          "bits": [ 68 ],
+          "bits": [ 65 ],
           "attributes": {
             "abc9_carry": "00000000000000000000000000000001",
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
           }
         },
-        "stretch_SB_DFFESS_Q_22_D": {
-          "hide_name": 0,
-          "bits": [ 70 ],
-          "attributes": {
-          }
-        },
-        "stretch_SB_DFFESS_Q_23_D": {
+        "stretch_SB_DFFESS_Q_21_D": {
           "hide_name": 0,
           "bits": [ 71 ],
           "attributes": {
           }
         },
-        "stretch_SB_DFFESS_Q_2_D": {
+        "stretch_SB_DFFESS_Q_21_D_SB_LUT4_O_I3": {
           "hide_name": 0,
-          "bits": [ 66 ],
-          "attributes": {
-          }
-        },
-        "stretch_SB_DFFESS_Q_2_D_SB_LUT4_O_I3": {
-          "hide_name": 0,
-          "bits": [ 65 ],
+          "bits": [ 70 ],
           "attributes": {
             "abc9_carry": "00000000000000000000000000000001",
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
           }
         },
-        "stretch_SB_DFFESS_Q_3_D": {
+        "stretch_SB_DFFESS_Q_22_D": {
+          "hide_name": 0,
+          "bits": [ 72 ],
+          "attributes": {
+          }
+        },
+        "stretch_SB_DFFESS_Q_23_D": {
           "hide_name": 0,
           "bits": [ 73 ],
           "attributes": {
           }
         },
-        "stretch_SB_DFFESS_Q_3_D_SB_LUT4_O_I3": {
+        "stretch_SB_DFFESS_Q_2_D": {
           "hide_name": 0,
-          "bits": [ 72 ],
+          "bits": [ 68 ],
           "attributes": {
-            "abc9_carry": "00000000000000000000000000000001",
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
           }
         },
-        "stretch_SB_DFFESS_Q_4_D": {
+        "stretch_SB_DFFESS_Q_2_D_SB_LUT4_O_I3": {
+          "hide_name": 0,
+          "bits": [ 67 ],
+          "attributes": {
+            "abc9_carry": "00000000000000000000000000000001",
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
+          }
+        },
+        "stretch_SB_DFFESS_Q_3_D": {
           "hide_name": 0,
           "bits": [ 75 ],
           "attributes": {
           }
         },
-        "stretch_SB_DFFESS_Q_4_D_SB_LUT4_O_I3": {
+        "stretch_SB_DFFESS_Q_3_D_SB_LUT4_O_I3": {
           "hide_name": 0,
           "bits": [ 74 ],
           "attributes": {
             "abc9_carry": "00000000000000000000000000000001",
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
           }
         },
-        "stretch_SB_DFFESS_Q_5_D": {
+        "stretch_SB_DFFESS_Q_4_D": {
           "hide_name": 0,
           "bits": [ 77 ],
           "attributes": {
           }
         },
-        "stretch_SB_DFFESS_Q_5_D_SB_LUT4_O_I3": {
+        "stretch_SB_DFFESS_Q_4_D_SB_LUT4_O_I3": {
           "hide_name": 0,
           "bits": [ 76 ],
           "attributes": {
             "abc9_carry": "00000000000000000000000000000001",
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
           }
         },
-        "stretch_SB_DFFESS_Q_6_D": {
+        "stretch_SB_DFFESS_Q_5_D": {
           "hide_name": 0,
           "bits": [ 79 ],
           "attributes": {
           }
         },
-        "stretch_SB_DFFESS_Q_6_D_SB_LUT4_O_I3": {
+        "stretch_SB_DFFESS_Q_5_D_SB_LUT4_O_I3": {
           "hide_name": 0,
           "bits": [ 78 ],
           "attributes": {
             "abc9_carry": "00000000000000000000000000000001",
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
           }
         },
-        "stretch_SB_DFFESS_Q_7_D": {
+        "stretch_SB_DFFESS_Q_6_D": {
           "hide_name": 0,
           "bits": [ 81 ],
           "attributes": {
           }
         },
-        "stretch_SB_DFFESS_Q_7_D_SB_LUT4_O_I3": {
+        "stretch_SB_DFFESS_Q_6_D_SB_LUT4_O_I3": {
           "hide_name": 0,
           "bits": [ 80 ],
           "attributes": {
             "abc9_carry": "00000000000000000000000000000001",
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
           }
         },
-        "stretch_SB_DFFESS_Q_8_D": {
+        "stretch_SB_DFFESS_Q_7_D": {
           "hide_name": 0,
           "bits": [ 83 ],
           "attributes": {
           }
         },
-        "stretch_SB_DFFESS_Q_8_D_SB_LUT4_O_I3": {
+        "stretch_SB_DFFESS_Q_7_D_SB_LUT4_O_I3": {
           "hide_name": 0,
           "bits": [ 82 ],
           "attributes": {
             "abc9_carry": "00000000000000000000000000000001",
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
           }
         },
-        "stretch_SB_DFFESS_Q_9_D": {
+        "stretch_SB_DFFESS_Q_8_D": {
           "hide_name": 0,
           "bits": [ 85 ],
           "attributes": {
           }
         },
-        "stretch_SB_DFFESS_Q_9_D_SB_LUT4_O_I3": {
+        "stretch_SB_DFFESS_Q_8_D_SB_LUT4_O_I3": {
           "hide_name": 0,
           "bits": [ 84 ],
           "attributes": {
             "abc9_carry": "00000000000000000000000000000001",
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
+          }
+        },
+        "stretch_SB_DFFESS_Q_9_D": {
+          "hide_name": 0,
+          "bits": [ 87 ],
+          "attributes": {
+          }
+        },
+        "stretch_SB_DFFESS_Q_9_D_SB_LUT4_O_I3": {
+          "hide_name": 0,
+          "bits": [ 86 ],
+          "attributes": {
+            "abc9_carry": "00000000000000000000000000000001",
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
           }
         },
         "stretch_SB_DFFESS_Q_D": {
           "hide_name": 0,
-          "bits": [ 41 ],
+          "bits": [ 43 ],
           "attributes": {
           }
         },
         "stretch_SB_DFFESS_Q_D_SB_LUT4_O_I3": {
           "hide_name": 0,
-          "bits": [ 86 ],
+          "bits": [ 88 ],
           "attributes": {
             "abc9_carry": "00000000000000000000000000000001",
-            "src": "top.sv:29.39-29.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
+            "src": "top.sv:32.39-32.50|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
           }
         },
         "sync.clk": {
           "hide_name": 0,
-          "bits": [ 4 ],
+          "bits": [ 5 ],
           "attributes": {
             "hdlname": "sync clk",
             "src": "sync.sv:4.17-4.20"
@@ -12630,7 +13899,7 @@
         },
         "sync.out": {
           "hide_name": 0,
-          "bits": [ 7 ],
+          "bits": [ 8 ],
           "attributes": {
             "hdlname": "sync out",
             "src": "sync.sv:6.18-6.21"
@@ -12638,10 +13907,252 @@
         },
         "sync.temp": {
           "hide_name": 0,
-          "bits": [ 87 ],
+          "bits": [ 89 ],
           "attributes": {
             "hdlname": "sync temp",
             "src": "sync.sv:9.7-9.11"
+          }
+        },
+        "tone": {
+          "hide_name": 0,
+          "bits": [ 42 ],
+          "attributes": {
+            "src": "top.sv:37.7-37.11"
+          }
+        },
+        "tone_SB_DFFE_Q_D": {
+          "hide_name": 0,
+          "bits": [ 90 ],
+          "attributes": {
+          }
+        },
+        "tone_SB_DFFE_Q_E": {
+          "hide_name": 0,
+          "bits": [ 91 ],
+          "attributes": {
+          }
+        },
+        "tone_SB_DFFE_Q_E_SB_LUT4_O_I3": {
+          "hide_name": 0,
+          "bits": [ 92, 93, 94, 95 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:6.21-6.22"
+          }
+        },
+        "tone_cnt": {
+          "hide_name": 0,
+          "bits": [ 99, 98, 97, 96, 103, 102, 101, 100, 107, 106, 105, 104, 111, 110, 109, 108 ],
+          "attributes": {
+            "src": "top.sv:36.13-36.21"
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_10_D": {
+          "hide_name": 0,
+          "bits": [ 114 ],
+          "attributes": {
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_10_D_SB_LUT4_O_I3": {
+          "hide_name": 0,
+          "bits": [ 115 ],
+          "attributes": {
+            "abc9_carry": "00000000000000000000000000000001",
+            "src": "top.sv:44.13-44.24|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_11_D": {
+          "hide_name": 0,
+          "bits": [ 117 ],
+          "attributes": {
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_11_D_SB_LUT4_O_I3": {
+          "hide_name": 0,
+          "bits": [ 116 ],
+          "attributes": {
+            "abc9_carry": "00000000000000000000000000000001",
+            "src": "top.sv:44.13-44.24|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_12_D": {
+          "hide_name": 0,
+          "bits": [ 119 ],
+          "attributes": {
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_12_D_SB_LUT4_O_I3": {
+          "hide_name": 0,
+          "bits": [ 118 ],
+          "attributes": {
+            "abc9_carry": "00000000000000000000000000000001",
+            "src": "top.sv:44.13-44.24|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_13_D": {
+          "hide_name": 0,
+          "bits": [ 121 ],
+          "attributes": {
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_13_D_SB_LUT4_O_I3": {
+          "hide_name": 0,
+          "bits": [ 120 ],
+          "attributes": {
+            "abc9_carry": "00000000000000000000000000000001",
+            "src": "top.sv:44.13-44.24|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_14_D": {
+          "hide_name": 0,
+          "bits": [ 122 ],
+          "attributes": {
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_15_D": {
+          "hide_name": 0,
+          "bits": [ 123 ],
+          "attributes": {
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_1_D": {
+          "hide_name": 0,
+          "bits": [ 113 ],
+          "attributes": {
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_1_D_SB_LUT4_O_I3": {
+          "hide_name": 0,
+          "bits": [ 124 ],
+          "attributes": {
+            "abc9_carry": "00000000000000000000000000000001",
+            "src": "top.sv:44.13-44.24|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_2_D": {
+          "hide_name": 0,
+          "bits": [ 126 ],
+          "attributes": {
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_2_D_SB_LUT4_O_I3": {
+          "hide_name": 0,
+          "bits": [ 125 ],
+          "attributes": {
+            "abc9_carry": "00000000000000000000000000000001",
+            "src": "top.sv:44.13-44.24|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_3_D": {
+          "hide_name": 0,
+          "bits": [ 128 ],
+          "attributes": {
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_3_D_SB_LUT4_O_I3": {
+          "hide_name": 0,
+          "bits": [ 127 ],
+          "attributes": {
+            "abc9_carry": "00000000000000000000000000000001",
+            "src": "top.sv:44.13-44.24|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_4_D": {
+          "hide_name": 0,
+          "bits": [ 130 ],
+          "attributes": {
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_4_D_SB_LUT4_O_I3": {
+          "hide_name": 0,
+          "bits": [ 129 ],
+          "attributes": {
+            "abc9_carry": "00000000000000000000000000000001",
+            "src": "top.sv:44.13-44.24|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_5_D": {
+          "hide_name": 0,
+          "bits": [ 132 ],
+          "attributes": {
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_5_D_SB_LUT4_O_I3": {
+          "hide_name": 0,
+          "bits": [ 131 ],
+          "attributes": {
+            "abc9_carry": "00000000000000000000000000000001",
+            "src": "top.sv:44.13-44.24|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_6_D": {
+          "hide_name": 0,
+          "bits": [ 134 ],
+          "attributes": {
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_6_D_SB_LUT4_O_I3": {
+          "hide_name": 0,
+          "bits": [ 133 ],
+          "attributes": {
+            "abc9_carry": "00000000000000000000000000000001",
+            "src": "top.sv:44.13-44.24|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_7_D": {
+          "hide_name": 0,
+          "bits": [ 136 ],
+          "attributes": {
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_7_D_SB_LUT4_O_I3": {
+          "hide_name": 0,
+          "bits": [ 135 ],
+          "attributes": {
+            "abc9_carry": "00000000000000000000000000000001",
+            "src": "top.sv:44.13-44.24|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_8_D": {
+          "hide_name": 0,
+          "bits": [ 138 ],
+          "attributes": {
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_8_D_SB_LUT4_O_I3": {
+          "hide_name": 0,
+          "bits": [ 137 ],
+          "attributes": {
+            "abc9_carry": "00000000000000000000000000000001",
+            "src": "top.sv:44.13-44.24|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_9_D": {
+          "hide_name": 0,
+          "bits": [ 140 ],
+          "attributes": {
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_9_D_SB_LUT4_O_I3": {
+          "hide_name": 0,
+          "bits": [ 139 ],
+          "attributes": {
+            "abc9_carry": "00000000000000000000000000000001",
+            "src": "top.sv:44.13-44.24|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_D": {
+          "hide_name": 0,
+          "bits": [ 112 ],
+          "attributes": {
+          }
+        },
+        "tone_cnt_SB_DFFSR_Q_D_SB_LUT4_O_I3": {
+          "hide_name": 0,
+          "bits": [ 141 ],
+          "attributes": {
+            "abc9_carry": "00000000000000000000000000000001",
+            "src": "top.sv:44.13-44.24|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4|/Users/nataliearai/.apio/packages/oss-cad-suite/libexec/../share/yosys/ice40/abc9_model.v:4.9-4.11"
           }
         }
       }

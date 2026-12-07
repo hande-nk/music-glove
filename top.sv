@@ -1,10 +1,12 @@
 module top (
     input logic button,
-    output logic sound
+    output logic sound,
+    output logic speaker
 );
 
 logic clk;
 logic pulse;
+logic out;
 logic [23:0] stretch = '0;
 
 // 48 MHz
@@ -24,10 +26,25 @@ edge_detect edge_detect(
     .pulse(pulse)
 );
 
+// timer
 always_ff @(posedge clk)
     if (pulse)            stretch <= '1;
     else if (stretch != 0) stretch <= stretch - 1;
 
+// generates 440 Hz square wave
+localparam int HALF_PERIOD = 48_000_000 / (2*880); //54545 clocks; changing the denominator changes the sound
+logic[15:0] tone_cnt = '0;
+logic tone = 1'b0;
+// flips the pulse every 54545 clock ticks
+always_ff @(posedge clk)
+if (tone_cnt == HALF_PERIOD - 1) begin
+    tone_cnt <= '0;
+    tone <= ~tone;
+end else
+tone_cnt <= tone_cnt +1;
+
 assign sound = (stretch != 0);
+// constrict the wave that is passed to the speaker to only 0.35 s
+assign speaker = tone & (stretch != 0);
 
 endmodule
