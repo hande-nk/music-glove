@@ -1,13 +1,15 @@
 module top (
     input logic button,
     output logic sound,
-    output logic speaker
+    output logic speaker,
+    input logic rec_n // record button
 );
 
 logic clk;
 logic pulse;
 logic out;
 logic [23:0] stretch = '0;
+logic note_on; 
 
 // 48 MHz
 SB_HFOSC #(
@@ -43,6 +45,13 @@ if (tone_cnt == HALF_PERIOD - 1) begin
 end else
 tone_cnt <= tone_cnt +1;
 
+ // one-channel RAM looper
+looper #(.N_CH(1)) looper (  
+    .clk(clk),                
+    .rec(~rec_n),             
+    .btn(stretch != 0),       
+    .notes(note_on)           
+);
 assign sound = (stretch != 0);
 // constrict the wave that is passed to the speaker to only 0.35 s
 assign speaker = tone & (stretch != 0);
