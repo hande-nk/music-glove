@@ -1,32 +1,26 @@
 // looper records 4s of button presses, then plays them back on repeat
 
-module looper (
-    input  logic clk, //48 MHz clock from the oscillator in top
-    input  logic in,  //1 while the beep is on (live input)
-    output logic out  //1 when the speaker should play (live or recorded)
+module looper #(
+    parameter N_CH = 1,  // number of channels 
+    parameter FAST_BITS = 19, // 48 MHz / 2^19 = 91.6 samples per second
+    parameter ADDR_WIDTH = 9   // 2^9 = 512 samples = 5.6 s loop
+) (
+    input  logic clk,   // 48 MHz clock from SB_HFOSC 
+    input  logic [N_CH-1:0] btn, // 1 while a note is on 
+    output logic [N_CH-1:0] notes  // 1 when that note should sound
 );
+    // counts every clock, wraps every 2^19 clocks
+    logic [FAST_BITS-1:0] fastcounter = '0; 
+    logic tick; //high at start                            
+    logic last; //high at end                         
+    always_ff @(posedge clk) // every clock edge
+        fastcounter <= fastcounter + 1'b1;  // count up, overflow wraps to 0 by itself
+    assign tick = (fastcounter == '0); // all zeros = start of a sample
+    assign last = (fastcounter == '1); // all ones = end of a sample
 
-//Constants
-// clocks per sample: 48 MHz / 480,000 = 100 samples per second
-localparam int TICK = 480_000; 
-// samples in one loop: 400 x 10 ms = 4 seconds
-localparam int LEN = 400; 
-
-//The three states
-typedef enum logic [1:0] {IDLE, RECORD, PLAY} state_t; 
-// start out waiting for the first press
-state_t state = IDLE;
-
-//Registers
-logic [18:0] tick_cnt = '0; // counts clocks up to TICK
-logic tick;  // 1 for one clock every 10 ms
-logic [8:0] idx = '0; / which of the 400 slots we are on
-logic [LEN-1:0] mem = '0; // the loop itself: 1 bit per slot, 1 = beep
-
-//100 Hz tick
-assign tick = (tick_cnt == TICK - 1); // tick is high on the last count only
-
-always_ff @(posedge clk) begin        // runs every clock edge
-    if (tick) tick_cnt <= '0;         // reached the top, start over
-    else      tick_cnt <= tick_cnt + 1; // otherwise keep counting
-end
+    //Register 
+    logic [ADDR_WIDTH-1:0] sample_counter = '0; // current RAM address
+    logic recording = 1'b0;                     
+    logic playing   = 1'b0;         
+    
+    
