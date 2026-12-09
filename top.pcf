@@ -1,6 +1,7 @@
 #inputs
 set_io -pullup yes button 28
 set_io -pullup yes rec_n 2
+set_io midi_in 27 
 
 #outputs
 set_io sound 9
