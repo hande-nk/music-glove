@@ -1,7 +1,8 @@
 module top (
     input logic button,
     output logic sound,
-    output logic speaker
+    output logic speaker,
+    input logic rec_n
 );
 
 logic clk;
@@ -46,7 +47,8 @@ tone_cnt <= tone_cnt +1;
 
  // one-channel RAM looper
 looper #(.N_CH(1)) looper ( 
-    .clk(clk),              
+    .clk(clk),  
+    .rec(~rec_n),            
     .btn(stretch != 0),    
     .notes(note_on)        
 );

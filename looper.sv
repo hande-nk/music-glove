@@ -1,43 +1,40 @@
-// looper records 4s of button presses, then plays them back on repeat
+// looper: hold rec to record, release rec to loop the take forever
 
 module looper #(
     parameter N_CH = 1,  // number of channels 
     parameter FAST_BITS = 19, // 48 MHz / 2^19 = 91.6 samples per second
     parameter ADDR_WIDTH = 9   // 2^9 = 512 samples = 5.6 s loop
 ) (
-    input  logic clk,   // 48 MHz clock from SB_HFOSC 
-    input  logic [N_CH-1:0] btn, // 1 while a note is on 
-    output logic [N_CH-1:0] notes  // 1 when that note should sound
+    input logic clk,  
+    input logic rec,
+    input logic [N_CH-1:0] btn, 
+    output logic [N_CH-1:0] notes  
 );
     // counts every clock, wraps every 2^19 clocks
     logic [FAST_BITS-1:0] fastcounter = '0; 
-    logic tick; //high at start                            
-    logic last; //high at end                         
+    logic tick; //high at start                                             
     always_ff @(posedge clk) // every clock edge
-        fastcounter <= fastcounter + 1'b1;  // count up, overflow wraps to 0 by itself
-    assign tick = (fastcounter == '0); // all zeros = start of a sample
-    assign last = (fastcounter == '1); // all ones = end of a sample
+        fastcounter <= fastcounter + 1'b1;  
+    assign tick = (fastcounter == '0); 
 
     //Register 
     logic [ADDR_WIDTH-1:0] sample_counter = '0; // current RAM address
-    logic recording = 1'b0;                     
-    logic playing   = 1'b0;         
+    logic [ADDR_WIDTH-1:0] length = '0; // length of the recording
+    logic rec_prev = 1'b0; // record button at the last tick        
     
     always_ff @(posedge clk) begin                       
-        if (tick) begin                                    
-            if (!recording && !playing) begin  // waiting for the first press
-                if (btn != '0) recording <= 1'b1;          
+        if (tick) begin 
+            rec_prev <= rec;    
+            if (rec && !rec_prev)                                                             
                 sample_counter <= '0;                     
-            end                                            
-            else begin    
-                // first pass just hit the last address                                
-                if (recording && sample_counter == '1) begin 
-                    recording <= 1'b0;                     
-                    playing   <= 1'b1;                    
-                end        
-                // next sample, overflow wraps to 0                               
-                sample_counter <= sample_counter + 1'b1;   
-            end                                            
+            else if (!rec && rec_prev) begin
+                length <= sample_counter;
+                sample_counter <= '0;
+            end   
+            else if (!rec && sample_counter == length)
+                sample_counter <= '0;                                         
+            else                              
+                sample_counter <= sample_counter + 1'b1;                                               
         end                                                
     end  
 
@@ -54,10 +51,10 @@ module looper #(
         .r_addr(sample_counter), // read the current sample
         .r_data(r_data), // recorded note comes out here
         .w_addr(sample_counter), // write back to the same sample
-        .w_data((playing ? r_data : '0) | btn), // fresh take while recording
-        .w_enable(last && (recording || playing)) // write once per sample
+        .w_data(btn), // fresh take while recording
+        .w_enable(rec_prev) // write once per sample
     );                          
         
-    assign notes = btn | (playing ? r_data : '0); 
+    assign notes = btn | (rec_prev ? '0 : r_data);
 
 endmodule // end of looper                                                                 
