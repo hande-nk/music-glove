@@ -23,4 +23,41 @@ module looper #(
     logic recording = 1'b0;                     
     logic playing   = 1'b0;         
     
-    
+    always_ff @(posedge clk) begin                       
+        if (tick) begin                                    
+            if (!recording && !playing) begin  // waiting for the first press
+                if (btn != '0) recording <= 1'b1;          
+                sample_counter <= '0;                     
+            end                                            
+            else begin    
+                // first pass just hit the last address                                
+                if (recording && sample_counter == '1) begin 
+                    recording <= 1'b0;                     
+                    playing   <= 1'b1;                    
+                end        
+                // next sample, overflow wraps to 0                               
+                sample_counter <= sample_counter + 1'b1;   
+            end                                            
+        end                                                
+    end  
+
+    //RAM
+    //play back at this address
+    logic [N_CH-1:0] r_data;
+    // dual-port RAM 
+    ramdp #(                                         
+        .WORD_SIZE(N_CH),                          
+        .N_WORDS(2**ADDR_WIDTH),                  
+        .ADDR_WIDTH(ADDR_WIDTH)                     
+    ) ram (                                          
+        .clk(clk),                                   
+        .r_addr(sample_counter), // read the current sample
+        .r_data(r_data), // recorded note comes out here
+        .w_addr(sample_counter), // write back to the same sample
+        .w_data((playing ? r_data : '0) | btn), // fresh take while recording
+        .w_enable(last && (recording || playing)) // write once per sample
+    );                          
+        
+    assign notes = btn | (playing ? r_data : '0); 
+
+endmodule // end of looper                                                                 
