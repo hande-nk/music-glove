@@ -1,23 +1,37 @@
-timestamp: "07164104231"
-arch: ice40
-fpga_info {
-  fpga_id: "ice40up5k-sg48"
-  part_num: "ICE40UP5K-SG48"
+timestamp: "08194759118"
+fpga_definition {
+  arch: ice40
+  vendor_part: "ICE40UP5K-SG48"
   size: "5k"
   ice40_params {
-    type: "up5k"
-    package: "sg48"
+    nextpnr_type: "up5k"
+    nextpnr_package: "sg48"
   }
 }
 environment {
   platform_id: "darwin-arm64"
-  is_windows: false
   terminal_mode: FORCE_TERMINAL
   theme_name: "light"
-  yosys_path: "/Users/nataliearai/.apio/packages/oss-cad-suite/share/yosys"
-  trellis_path: "/Users/nataliearai/.apio/packages/oss-cad-suite/share/trellis"
+  yosys_path: "/Users/handenazkavas/.apio/packages/oss-cad-suite/share/yosys"
+  trellis_path: "/Users/handenazkavas/.apio/packages/oss-cad-suite/share/trellis"
   scons_shell_id: "zsh"
-  xilinx_prjxray_db_path: "/Users/nataliearai/.apio/packages/openxc7/share/nextpnr/external/prjxray-db"
+  xilinx_prjxray_db_path: "/Users/handenazkavas/.apio/packages/openxc7/share/nextpnr/external/prjxray-db"
+  tools_env_mutations {
+    add_to_path: "/Users/handenazkavas/.apio/packages/oss-cad-suite/bin"
+    add_to_path: "/Users/handenazkavas/.apio/packages/openxc7/bin"
+    add_to_path: "/Users/handenazkavas/.apio/packages/verible/bin"
+    delete_env_var: "PYTHONPATH"
+    delete_env_var: "PYTHONHOME"
+    add_env_vars {
+      name: "VIRTUAL_ENV"
+      value: "/Users/handenazkavas/.apio/packages/oss-cad-suite"
+    }
+    add_env_vars {
+      name: "VERILATOR_ROOT"
+      value: "/Users/handenazkavas/.apio/packages/oss-cad-suite/share/verilator"
+    }
+    pyinstaller_linux_fix: false
+  }
 }
 apio_env_params {
   env_name: "default"
