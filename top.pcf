@@ -5,4 +5,3 @@ set_io midi_in 27
 #outputs
 set_io sound 9
 set_io speaker 13
-git
