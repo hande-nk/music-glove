@@ -117,8 +117,8 @@ always_comb begin
         7'd108: half_period = 20'd5733;
         7'd109: half_period = 20'd5412;
         7'd110: half_period = 20'd5108;
-        7'd111: half_period = 20'd4821
-        7'd112: half_period = 20'd4551
+        7'd111: half_period = 20'd4821;
+        7'd112: half_period = 20'd4551;
         7'd113: half_period = 20'd4295;
         7'd114: half_period = 20'd4054;
         7'd115: half_period = 20'd3827;

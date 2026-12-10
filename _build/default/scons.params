@@ -1,4 +1,4 @@
-timestamp: "09152318809"
+timestamp: "10162158635"
 arch: ice40
 fpga_info {
   fpga_id: "ice40up5k-sg48"
@@ -8,6 +8,11 @@ fpga_info {
     type: "up5k"
     package: "sg48"
   }
+}
+verbosity {
+  all: false
+  synth: false
+  pnr: false
 }
 environment {
   platform_id: "darwin-arm64"
@@ -23,9 +28,4 @@ apio_env_params {
   env_name: "default"
   board_id: "upduino31"
   top_module: "top"
-}
-target {
-  upload {
-    programmer_cmd: "iceprog -d d:1/1 $SOURCE"
-  }
 }
