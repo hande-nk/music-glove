@@ -66,6 +66,6 @@ end else
 tone_cnt <= tone_cnt +1;
 
 // constrict the wave that is passed to the speaker to only 0.35 s
-assign speaker = tone & (stretch != 0);
+assign speaker = tone;
 
 endmodule
