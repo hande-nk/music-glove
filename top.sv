@@ -66,11 +66,11 @@ end else
 tone_cnt <= tone_cnt +1;
 
 // constrict the wave that is passed to the speaker to only 0.35 s
-// assign speaker = tone & (stretch != 0);
+assign speaker = tone & (stretch != 0);
 
 // TEST: speaker driven directly from a counter, ignores buttons
-logic [23:0] test_cnt = '0;
-always_ff @(posedge clk) test_cnt <= test_cnt + 1;
-assign speaker = test_cnt[16];   // ~183 Hz
+// logic [23:0] test_cnt = '0;
+// always_ff @(posedge clk) test_cnt <= test_cnt + 1;
+// assign speaker = test_cnt[16];   // ~183 Hz
 
 endmodule
