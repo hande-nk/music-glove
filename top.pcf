@@ -1,12 +1,11 @@
 #inputs
-set_io -pullup yes buttons[0] 28
-set_io -pullup yes buttons[1] ?
-set_io -pullup yes buttons[2] ?
-set_io -pullup yes buttons[3] ?
-set_io -pullup yes buttons[4] ?
-set_io -pullup yes record ?
+set_io -pullup yes buttons[0] 25
+set_io -pullup yes buttons[1] 26
+set_io -pullup yes buttons[2] 27
+set_io -pullup yes buttons[3] 32
+set_io -pullup yes buttons[4] 35
+set_io -pullup yes record 43
 
 
 #outputs
-set_io sound 9
 set_io speaker 13
