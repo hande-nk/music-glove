@@ -5,7 +5,6 @@ module top (
 );
 
 logic clk;
-logic [23:0] stretch = '0;
 
 // 48 MHz
 SB_HFOSC #(
@@ -26,6 +25,10 @@ generate
     end
 endgenerate
 
+logic rec;
+sync u_rec_sync(.clk(clk), .in(~record), .out(rec));
+
+logic [23:0] stretch = '0; // 2^23 / 24 MHz = 0.35 s
 logic [2:0] note = '0;
 always_ff @(posedge clk) begin
     if (|pulse) begin
@@ -40,17 +43,35 @@ always_ff @(posedge clk) begin
     end
 end
 
+logic [4:0] live;
+always_comb begin
+    live = '0;
+    if (stretch != 0 && note != 0)
+        live[note - 1] = 1'b1;
+end
+
+// looper: 5 channels, one per note
+// FAST_BITS = 18 because the clock is now 24 MHz (keeps 91.6 samples/s, 5.6 s loop)
+logic [4:0] notes;
+looper #(
+    .N_CH(5),
+    .FAST_BITS(18)
+) u_looper (
+    .clk(clk),
+    .rec(rec),
+    .btn(live),
+    .notes(notes)   // live notes OR the recorded loop
+);
+
 // generates 880 Hz square wave
 logic [15:0] half_period;
 always_comb begin
-    case (note)
-        3'd1:    half_period = 16'd27273;   // one branch per value
-        3'd2:    half_period = 16'd24292;
-        3'd3:    half_period = 16'd22945;
-        3'd4:    half_period = 16'd20443;
-        3'd5:    half_period = 16'd18210;
-        default: half_period = 16'd27273;   // any other value
-    endcase
+    if      (notes[0]) half_period = 16'd27273;  // 440 Hz
+    else if (notes[1]) half_period = 16'd24292;  // 494 Hz
+    else if (notes[2]) half_period = 16'd22945;  // 523 Hz
+    else if (notes[3]) half_period = 16'd20443;  // 587 Hz
+    else if (notes[4]) half_period = 16'd18210;  // 659 Hz
+    else               half_period = 16'd27273;
 end
 logic[15:0] tone_cnt = '0;
 logic tone = 1'b0;
@@ -66,7 +87,7 @@ end else
 tone_cnt <= tone_cnt +1;
 
 // constrict the wave that is passed to the speaker to only 0.35 s
-assign speaker = tone & (stretch != 0);
+assign speaker = tone & (|notes);
 
 // TEST: speaker driven directly from a counter, ignores buttons
 // logic [23:0] test_cnt = '0;

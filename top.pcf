@@ -4,7 +4,7 @@ set_io -pullup yes buttons[1] 26
 set_io -pullup yes buttons[2] 27
 set_io -pullup yes buttons[3] 32
 set_io -pullup yes buttons[4] 35
-set_io -pullup yes record 43
+set_io -pullup yes record 28
 
 
 #outputs
