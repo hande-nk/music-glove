@@ -1,4 +1,4 @@
-timestamp: "07164104231"
+timestamp: "11140908464"
 arch: ice40
 fpga_info {
   fpga_id: "ice40up5k-sg48"
@@ -9,23 +9,23 @@ fpga_info {
     package: "sg48"
   }
 }
+verbosity {
+  all: false
+  synth: false
+  pnr: false
+}
 environment {
-  platform_id: "darwin-arm64"
-  is_windows: false
+  platform_id: "windows-amd64"
+  is_windows: true
   terminal_mode: FORCE_TERMINAL
   theme_name: "light"
-  yosys_path: "/Users/nataliearai/.apio/packages/oss-cad-suite/share/yosys"
-  trellis_path: "/Users/nataliearai/.apio/packages/oss-cad-suite/share/trellis"
-  scons_shell_id: "zsh"
-  xilinx_prjxray_db_path: "/Users/nataliearai/.apio/packages/openxc7/share/nextpnr/external/prjxray-db"
+  yosys_path: "C:\\Users\\camgr\\.apio\\packages\\oss-cad-suite\\share\\yosys"
+  trellis_path: "C:\\Users\\camgr\\.apio\\packages\\oss-cad-suite\\share\\trellis"
+  scons_shell_id: "cmd"
+  xilinx_prjxray_db_path: "C:\\Users\\camgr\\.apio\\packages\\openxc7\\share\\nextpnr\\external\\prjxray-db"
 }
 apio_env_params {
   env_name: "default"
   board_id: "upduino31"
   top_module: "top"
-}
-target {
-  upload {
-    programmer_cmd: "iceprog -d d:0/1 $SOURCE"
-  }
 }

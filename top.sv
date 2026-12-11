@@ -9,7 +9,7 @@ logic [23:0] stretch = '0;
 
 // 48 MHz
 SB_HFOSC #(
-    .CLKHF_DIV("0b00")
+    .CLKHF_DIV("0b01")
 ) osc (
     .CLKHFPU(1'b1), // power up
     .CLKHFEN(1'b1), // enable
@@ -44,12 +44,12 @@ end
 logic [15:0] half_period;
 always_comb begin
     case (note)
-        3'd1:    half_period = 16'd54545;   // one branch per value
-        3'd2:    half_period = 16'd48583;
-        3'd3:    half_period = 16'd45889;
-        3'd4:    half_period = 16'd40886;
-        3'd5:    half_period = 16'd36419;
-        default: half_period = 16'd54545;   // any other value
+        3'd1:    half_period = 16'd27273;   // one branch per value
+        3'd2:    half_period = 16'd24292;
+        3'd3:    half_period = 16'd22945;
+        3'd4:    half_period = 16'd20443;
+        3'd5:    half_period = 16'd18210;
+        default: half_period = 16'd27273;   // any other value
     endcase
 end
 logic[15:0] tone_cnt = '0;
