@@ -1,4 +1,4 @@
-timestamp: "11141747125"
+timestamp: "11153901235"
 arch: ice40
 fpga_info {
   fpga_id: "ice40up5k-sg48"
@@ -26,6 +26,6 @@ environment {
 }
 apio_env_params {
   env_name: "default"
-  board_id: "upduino31"
+  board_id: "upduino3"
   top_module: "top"
 }

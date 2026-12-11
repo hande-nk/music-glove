@@ -65,29 +65,29 @@ looper #(
 
 // generates 880 Hz square wave
 logic [15:0] half_period;
-always_comb begin
-    if      (notes[0]) half_period = 16'd27273;  // 440 Hz
-    else if (notes[1]) half_period = 16'd24292;  // 494 Hz
-    else if (notes[2]) half_period = 16'd22945;  // 523 Hz
-    else if (notes[3]) half_period = 16'd20443;  // 587 Hz
-    else if (notes[4]) half_period = 16'd18210;  // 659 Hz
-    else               half_period = 16'd27273;
+always_ff @(posedge clk) begin
+    if      (notes[0]) half_period <= 16'd27273;  // 440 Hz
+    else if (notes[1]) half_period <= 16'd24292;  // 494 Hz
+    else if (notes[2]) half_period <= 16'd22945;  // 523 Hz
+    else if (notes[3]) half_period <= 16'd20443;  // 587 Hz
+    else if (notes[4]) half_period <= 16'd18210;  // 659 Hz
+    else               half_period <= 16'd27273;
 end
 logic[15:0] tone_cnt = '0;
 logic tone = 1'b0;
 // flips the pulse every 54545 clock ticks
 always_ff @(posedge clk)
-if (|pulse) begin
-    tone_cnt <= '0;
-    tone     <= 1'b0;
-end else if (tone_cnt >= half_period - 1) begin
+if (tone_cnt >= half_period) begin
     tone_cnt <= '0;
     tone <= ~tone;
 end else
-tone_cnt <= tone_cnt +1;
+    tone_cnt <= tone_cnt +1;
+
+logic any_note = 1'b0;
+always_ff @(posedge clk) any_note <= |notes;
 
 // constrict the wave that is passed to the speaker to only 0.35 s
-assign speaker = tone & (|notes);
+assign speaker = tone & any_note;
 
 // TEST: speaker driven directly from a counter, ignores buttons
 // logic [23:0] test_cnt = '0;
