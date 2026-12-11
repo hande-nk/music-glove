@@ -134,7 +134,7 @@ always_comb begin
         7'd125: half_period = 20'd2148;
         7'd126: half_period = 20'd2027;
         7'd127: half_period = 20'd1913;
-        default: half_period <= 20'd54545; // default is note 69 because the midi sets note 69 as 400Hz
+        default: half_period = 20'd54545; // default is note 69 because the midi sets note 69 as 440Hz
     endcase
 end
 

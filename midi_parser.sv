@@ -25,7 +25,7 @@ always_ff @(posedge clk) begin
         end
         else begin 
             have_data1 <= 1'b0;
-            if (status[7:4] == 4'h9 || data[7:4] != 8'd0) begin
+            if (status[7:4] == 4'h9 && data != 8'd0) begin
                 note <= data1;
                 note_on <= 1'b1; // a key was just pressed
             end

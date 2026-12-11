@@ -1,7 +1,8 @@
 // looper: hold rec to record, release rec to loop the take forever
+// with midi addition, each sample now stores W bits
 
 module looper #(
-    parameter N_CH = 1,  // number of channels 
+    parameter N_CH = 8,  // number of channels 
     parameter FAST_BITS = 19, // 48 MHz / 2^19 = 91.6 samples per second
     parameter ADDR_WIDTH = 9   // 2^9 = 512 samples = 5.6 s loop
 ) (
@@ -19,7 +20,7 @@ module looper #(
 
     //Register 
     logic [ADDR_WIDTH-1:0] sample_counter = '0; // current RAM address
-    logic [ADDR_WIDTH-1:0] length = '0; // length of the recording
+    logic [ADDR_WIDTH-1:0] length = '0; // length of the reco// looper: hold rec to record, release rec to loop the take forever
     logic rec_prev = 1'b0; // record button at the last tick        
     
     always_ff @(posedge clk) begin                       
@@ -55,6 +56,6 @@ module looper #(
         .w_enable(rec_prev) // write once per sample
     );                          
         
-    assign notes = btn | (rec_prev ? '0 : r_data);
+    assign notes = btn[N_CH-1] ? btn : (rec_prev ? '0 : r_data);
 
 endmodule // end of looper                                                                 

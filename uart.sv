@@ -37,7 +37,7 @@ always_ff @(posedge clk) begin
         // data: read each bit and put the LSB first
         DATA: if (count == CLK_PER_BIT - 1) begin
             count <= '0;
-            shift <= {midi_rx, shift[7:0]};
+            shift <= {midi_rx, shift[7:1]};
             if (bit_index == 3'd7) begin 
                 state <= STOP;
             end
