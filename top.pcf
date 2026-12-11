@@ -8,4 +8,4 @@ set_io -pullup yes record 43
 
 
 #outputs
-set_io speaker 13
+set_io speaker 9
