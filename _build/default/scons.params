@@ -1,4 +1,4 @@
-timestamp: "10193818484"
+timestamp: "13133603669"
 arch: ice40
 fpga_info {
   fpga_id: "ice40up5k-sg48"
@@ -14,10 +14,10 @@ environment {
   is_windows: false
   terminal_mode: FORCE_TERMINAL
   theme_name: "light"
-  yosys_path: "/Users/nataliearai/.apio/packages/oss-cad-suite/share/yosys"
-  trellis_path: "/Users/nataliearai/.apio/packages/oss-cad-suite/share/trellis"
+  yosys_path: "/Users/bezawitgessesse/.apio/packages/oss-cad-suite/share/yosys"
+  trellis_path: "/Users/bezawitgessesse/.apio/packages/oss-cad-suite/share/trellis"
   scons_shell_id: "zsh"
-  xilinx_prjxray_db_path: "/Users/nataliearai/.apio/packages/openxc7/share/nextpnr/external/prjxray-db"
+  xilinx_prjxray_db_path: "/Users/bezawitgessesse/.apio/packages/openxc7/share/nextpnr/external/prjxray-db"
 }
 apio_env_params {
   env_name: "default"
@@ -26,6 +26,6 @@ apio_env_params {
 }
 target {
   upload {
-    programmer_cmd: "iceprog -d d:0/5 $SOURCE"
+    programmer_cmd: "iceprog -d d:0/4 $SOURCE"
   }
 }

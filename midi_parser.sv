@@ -2,8 +2,9 @@ module midi_parser (
     input logic clk,
     input logic [7:0] data,
     input logic valid,
-    output logic [6:0] note,
-    output logic note_on = 1'b0 // pulses high for one clock when a key is pressed
+    output logic [6:0] note = '0,
+    output logic note_on = 1'b0, // pulses high for one clock when a key is pressed
+    output logic gate = 1'b0 // stays high while the key is held
 );
 
 logic [7:0] status = '0;
@@ -28,6 +29,15 @@ always_ff @(posedge clk) begin
             if (status[7:4] == 4'h9 && data != 8'd0) begin
                 note <= data1;
                 note_on <= 1'b1; // a key was just pressed
+                gate <= 1'b1;
+            end
+            else if (status[7:4] == 4'h8 || (status[7:4] == 4'h9 && data == 8'd0)) begin
+                // if note off or (note is on and velocity is 0)
+            
+                // release if it's the note currently sounding
+                if (data1 == note)
+                    gate <= 1'b0;
+
             end
         end
     end
