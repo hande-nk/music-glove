@@ -1,8 +1,12 @@
 module top (
     input logic midi_in,
+    input logic rec_n,
+    input logic clk_12m, // 12 MHz oscillator (jumper from 12M to pin 20)
     output logic sound,
-    output logic speaker,
-    input logic rec_n
+    output logic speaker
+    output logic hsync, 
+    output logic vsync,
+    output logic [5:0] rgb
 );
 
     logic clk;
@@ -82,5 +86,52 @@ module top (
     assign sound = play_r[7];  
     // constrict the wave that is passed to the speaker to only 0.35 s
     assign speaker = tone & play_r[7];
+
+    // key tracking to see which of the 25 keys are held right now
+    logic [24:0] held;
+    key_state #(.BASE_NOTE(48)) key_state (
+        .clk(clk),
+        .data(data),
+        .valid(valid),
+        .held(held)
+    );
+
+    // vga using the 25.125 MHz pixel clock from the pll
+    logic clk_px;
+    logic locked;
+
+    mypll pll (
+        .clock_in(clk_12m),
+        .clock_out(clk_px),
+        .locked(locked)
+    );
+
+    //pass the held input through two flip flops on the pixel clock to sync everyting
+    logic [24:0] held_meta = '0;
+    logic [24:0] held_px = '0;
+    always_ff @(posedge clk_px) begin
+        held_meta <= held;
+        held_px <= held_meta;
+    end
+
+    logic vga_valid;
+    logic [9:0] col;
+    logic [9:0] row;
+    logic hsync_raw;
+    logic vsync_raw;
+
+    vga vga(.clk(clk_px), .hsync(hsync_raw), .vsync(vsync_raw), .valid(vga_valid), .col(col), .row(row));
+    keyboard_display display(.clk(clk_px), .valid(vga_valid), .row(row), .col(col), .held(held_px), .rgb(rgb));
+
+    // the display registers its output 1 clk late, so delay the sync by 1 clk
+    initial begin
+        hsync = 1'b1;
+        vsync = 1'b1;
+    end
+
+    always_ff @(posedge clk_px) begin
+        hsync <= hsync_raw;
+        vsync <= vsync_raw;
+    end
 
 endmodule

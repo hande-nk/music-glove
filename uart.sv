@@ -19,12 +19,12 @@ always_ff @(posedge clk) begin
     case (state)
         // idle: starts off high, changes to low when key is pressed (start)
         IDLE: if (!midi_rx) begin 
-            count <= '0;
+            count <= CLK_PER_BIT/2; // start halfway so we only have to count up the other half in START
             state <= START;
         end
         
         // start: wait half a bit so we read high or low of current bit being read
-        START: if (count == CLK_PER_BIT/2 - 1) begin // takes us to half a bit
+        START: if (count == CLK_PER_BIT - 1) begin // takes us to half a bit
             count <= '0;
             if (!midi_rx) begin
                 bit_index <= '0;
