@@ -10,7 +10,7 @@ module key_state #(
     output logic [24:0] held = '0
 );
 
-    logic [7:0] status - '0;
+    logic [7:0] status = '0;
     logic [6:0] data1 = '0;
     logic have_data1 = 1'b0;
 
@@ -18,7 +18,7 @@ module key_state #(
     logic [6:0] key_num;
     logic on_keyboard;
     assign key_num = data1 - BASE_NOTE[6:0];
-    assign on_keyboard = (data >= BASE_NOTE) && (data1 < BASE_NOTE + 25);
+    assign on_keyboard = (data1 >= BASE_NOTE) && (data1 < BASE_NOTE + 25);
 
     always_ff @(posedge clk) begin
         if (valid) begin
@@ -41,7 +41,7 @@ module key_state #(
                 if (on_keyboard) begin
                     if (status[7:4] == 4'h9 && data != 8'd0)
                         held[key_num[4:0]] <= 1'b1; // key is pressed
-                    else if [status[7:4]] == 4'h8 || status[7:4] == 4'h9
+                    else if (status[7:4] == 4'h8 || status[7:4] == 4'h9)
                         held[key_num[4:0]] <= 1'b0; // key is released
                 end
             end

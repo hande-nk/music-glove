@@ -1,9 +1,9 @@
-// keyboard_display: shows the keyboard with the scrolling color blocks for key presses
+// keyboard_display: shows the keyboframes
 
 module keyboard_display #(
     parameter int KEY_H = 120, // height of the keyboard
     parameter int BLACK_H = 75, // height of the black keys
-    parameter int X0 = 5. // left margin is (15 white keys)(42 px) = 630 px
+    parameter int X0 = 5, // left margin is (15 white keys)(42 px) = 630 px
     parameter int W = 42, // width of one white key
     parameter int BW_HALF = 13 // half the width of a black key
 ) (
@@ -11,8 +11,8 @@ module keyboard_display #(
     input logic valid, // high in the visible area
     input logic [9:0] row,
     input logic [9:0] col,
-    input logic [24:0] held // which keys are held, synced to this clk
-    output logic [5:] rgb
+    input logic [24:0] held, // which keys are held, synced to this clk
+    output logic [5:0] rgb
 );
 
     // figures out which key is at this column:
@@ -31,18 +31,18 @@ module keyboard_display #(
         else if (on_keyboard) begin
             if (white_cnt == W - 1) begin // finished one white key
                 white_cnt <= '0;
-                if (octave == 2'd1) 
+                if (octave == 2'd2) 
                     on_keyboard <= 1'b0; // was the last C, so the keyboard is done
                 else if (white == 3'd6) begin
                     white <= '0; // B (next octave's C)
                     octave <= octave + 1'b1;
                 end
+                else    
+                    white <= white + 1'b1;
             end 
-            else    
-                white <= white + 1'b1;
+            else 
+                white_cnt <= white_cnt + 1'b1;
         end
-        else 
-            white_cnt <= white_cnt + 1'b1;
     end
 
     //key number of the white key we are one
@@ -69,7 +69,7 @@ module keyboard_display #(
     logic in_black_right, in_black_left, in_black;
     assign in_black_right = on_keyboard && black_right && (white_cnt >= W - BW_HALF);
     assign in_black_left = on_keyboard && black_left && (white_cnt < BW_HALF);
-    assign in_black = on_keyboard || in_black_left;
+    assign in_black = in_black_right || in_black_left;
 
     // the lane is the key whose column this is
     logic [4:0] lane_key;
@@ -97,7 +97,7 @@ module keyboard_display #(
     logic [24:0] history; // which keys were held age # of frames ago
     ramdp #(
         .WORD_SIZE(25),
-        .N_WORDS(256).
+        .N_WORDS(256),
         .ADDR_WIDTH(8)
     ) history_ram (
         .clk(clk),
@@ -115,7 +115,7 @@ module keyboard_display #(
     logic stream_lane; // pixel is inside a lane
     assign keyboard_black = in_black && (row < BLACK_H);
     assign keyboard_key = keyboard_black ? lane_key : white_key;
-    assign stream_lane = one_keyboard && (in_black ? ((in_black_right && white_cnt > W - BW_HALF) || (in_black_left && white_cnt < BW_HALF - 1)) : (white_cnt >= 2 && white_cnt < W - 2));
+    assign stream_lane = on_keyboard && (in_black ? ((in_black_right && white_cnt > W - BW_HALF) || (in_black_left && white_cnt < BW_HALF - 1)) : (white_cnt >= 2 && white_cnt < W - 2));
 
     // one color per key, and a darker shade for a pressed key
     logic [4:0] draw_key;
@@ -124,31 +124,31 @@ module keyboard_display #(
     assign draw_key = (row < KEY_H) ? keyboard_key : lane_key;
     always_comb begin
         case (draw_key) // formatted as RRGGBB
-            5'd0: key_color = 6'b110000; // red
-            5'd1: key_color = 6'b110100;
-            5'd2: key_color = 6'b111000; // orange
-            5'd3: key_color = 6'b111100; // yellow
-            5'd4: key_color = 6'b101100;
-            5'd5: key_color = 6'b011100;
-            5'd6: key_color = 6'b001100; //green
-            5'd7: key_color = 6'b001101;
-            5'd8: key_color = 6'b001110;
-            5'd9: key_color = 6'b001111; // cyan
-            5'd10: key_color = 6'b001011;
-            5'd11: key_color = 6'b000111;
-            5'd12: key_color = 6'b000011; // blue
-            5'd13: key_color = 6'b010011;
-            5'd14: key_color = 6'b100011;
-            5'd15: key_color = 6'b110011; // magenta
-            5'd16: key_color = 6'b110010;
-            5'd17: key_color = 6'b110001;
-            5'd18: key_color = 6'b111010; // pink
-            5'd19: key_color = 6'b111110; // light yellow
-            5'd20: key_color = 6'b101110;
-            5'd21: key_color = 6'b101111;
-            5'd22: key_color = 6'b101011;
-            5'd23: key_color = 6'b111011;
-            default: key_color = 6'b110101; // key 24
+            5'd0: color = 6'b110000; // red
+            5'd1: color = 6'b110100;
+            5'd2: color = 6'b111000; // orange
+            5'd3: color = 6'b111100; // yellow
+            5'd4: color = 6'b101100;
+            5'd5: color = 6'b011100;
+            5'd6: color = 6'b001100; //green
+            5'd7: color = 6'b001101;
+            5'd8: color = 6'b001110;
+            5'd9: color = 6'b001111; // cyan
+            5'd10: color = 6'b001011;
+            5'd11: color = 6'b000111;
+            5'd12: color = 6'b000011; // blue
+            5'd13: color = 6'b010011;
+            5'd14: color = 6'b100011;
+            5'd15: color = 6'b110011; // magenta
+            5'd16: color = 6'b110010;
+            5'd17: color = 6'b110001;
+            5'd18: color = 6'b111010; // pink
+            5'd19: color = 6'b111110; // light yellow
+            5'd20: color = 6'b101110;
+            5'd21: color = 6'b101111;
+            5'd22: color = 6'b101011;
+            5'd23: color = 6'b111011;
+            default: color = 6'b110101; // key 24
         endcase
     end
 
@@ -178,6 +178,6 @@ module keyboard_display #(
     end
 
     always_ff @(posedge clk) 
-        rgb <= rgb_next
+        rgb <= rgb_next;
 
 endmodule

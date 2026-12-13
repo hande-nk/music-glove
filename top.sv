@@ -3,7 +3,7 @@ module top (
     input logic rec_n,
     input logic clk_12m, // 12 MHz oscillator (jumper from 12M to pin 20)
     output logic sound,
-    output logic speaker
+    output logic speaker,
     output logic hsync, 
     output logic vsync,
     output logic [5:0] rgb
@@ -13,6 +13,7 @@ module top (
     logic out;
     logic [23:0] stretch = '0;
     logic note_on; // looper output
+    logic gate;
 
 
     // 48 MHz
@@ -32,22 +33,22 @@ module top (
 
     sync sync(.clk(clk), .in(midi_in), .out(midi_rx));
     uart uart(.clk(clk), .midi_rx(midi_rx), .data(data), .valid(valid));
-    midi_parser midi_parser(.clk(clk), .data(data), .valid(valid), .note(note), .note_on(note_on));
+    midi_parser midi_parser(.clk(clk), .data(data), .valid(valid), .note(note), .note_on(note_on), .gate(gate));
     //edge_detect edge_detect(.clk(clk), .in(~out), .pulse(pulse)); // only needed for button
 
     // timer
-    always_ff @(posedge clk)
-        if (note_on)            stretch <= '1;
-        else if (stretch != 0) stretch <= stretch - 1;
+    // always_ff @(posedge clk)
+    //     if (note_on)            stretch <= '1;
+    //     else if (stretch != 0) stretch <= stretch - 1;
 
     // syncing the record button
     logic rec_s;
     sync u_sync_rec (.clk(clk), .in(rec_n), .out(rec_s));
 
     // register stretch before the looper (know if a note is playing)
-    logic playing = 1'b0;
-    always_ff @(posedge clk) 
-        playing <= (stretch != 0);
+    // logic playing = 1'b0;
+    // always_ff @(posedge clk) 
+    //     playing <= (stretch != 0);
 
     // translate midi outputs to looper inputs
     logic [7:0] play;
@@ -55,7 +56,7 @@ module top (
     looper #(.N_CH(8)) looper ( 
         .clk(clk),  
         .rec(~rec_s),            
-        .btn({playing, note}),   
+        .btn({gate, note}),   
         .notes(play)        
     );
 

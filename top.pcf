@@ -1,7 +1,16 @@
 #inputs
 set_io -pullup yes rec_n 2
-set_io -pullup yes midi_in 27 
+set_io -pullup yes midi_in 18 
+set_io clk_12m 20 
 
 #outputs
 set_io sound 9
 set_io speaker 13
+set_io hsync 25
+set_io vsync 23
+set_io rgb[0] 26
+set_io rgb[1] 27
+set_io rgb[2] 32
+set_io rgb[3] 35
+set_io rgb[4] 31
+set_io rgb[5] 37
