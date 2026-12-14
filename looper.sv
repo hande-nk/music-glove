@@ -2,8 +2,8 @@
 
 module looper #(
     parameter N_CH = 1,  // number of channels 
-    parameter FAST_BITS = 19, // 48 MHz / 2^19 = 91.6 samples per second
-    parameter ADDR_WIDTH = 9   // 2^9 = 512 samples = 5.6 s loop
+    parameter FAST_BITS = 40, // 48 MHz / 2^19 = 91.6 samples per second
+    parameter ADDR_WIDTH = 16   // 2^16 = 65536 samples = 12min loop
 ) (
     input logic clk,  
     input logic rec,
