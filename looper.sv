@@ -9,7 +9,8 @@ module looper #(
     input logic clk,  
     input logic rec,
     input logic [N_CH-1:0] btn, 
-    output logic [N_CH-1:0] notes  
+    output logic [N_CH-1:0] notes, // live input if the top (gate) bit is set
+    output logic [N_CH-1:0] loop // just the recording (0 while recording) 
 );
     // counts every clock, wraps every 2^19 clocks
     logic [FAST_BITS-1:0] fastcounter = '0; 
@@ -21,7 +22,12 @@ module looper #(
     //Register 
     logic [ADDR_WIDTH-1:0] sample_counter = '0; // current RAM address
     logic [ADDR_WIDTH-1:0] length = '0; // length of the reco// looper: hold rec to record, release rec to loop the take forever
-    logic rec_prev = 1'b0; // record button at the last tick        
+    logic rec_prev = 1'b0; // record button at the last tick 
+
+    // register to compare this ahead of time, which will be fine with timing because sample_counter only changes on a tick
+    logic at_end = 1'b0;
+    always_ff @(posedge clk)
+        at_end <= (sample_counter == length);
     
     always_ff @(posedge clk) begin                       
         if (tick) begin 
@@ -32,7 +38,7 @@ module looper #(
                 length <= sample_counter;
                 sample_counter <= '0;
             end   
-            else if (!rec && sample_counter == length)
+            else if (!rec && at_end)
                 sample_counter <= '0;                                         
             else                              
                 sample_counter <= sample_counter + 1'b1;                                               
@@ -56,6 +62,7 @@ module looper #(
         .w_enable(rec_prev) // write once per sample
     );                          
         
-    assign notes = btn[N_CH-1] ? btn : (rec_prev ? '0 : r_data);
+    assign loop = rec_prev ? '0 : r_data; // the recording (silent while recording)
+    assign notes = btn[N_CH-1] ? btn : loop; // live input wins over the recording
 
 endmodule // end of looper                                                                 

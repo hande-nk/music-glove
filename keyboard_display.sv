@@ -22,7 +22,7 @@ module keyboard_display #(
     logic on_keyboard = 1'b0; // high while col is over the keyboard (not in the margins)
 
     always_ff @(posedge clk) begin
-        if (col == X0 - 1) begin // next pixel is the first pixel of the keyboard
+        if (col == X0 - 2) begin // counters run one pixel ahead to fix for 25 MHz clock
             white_cnt <= '0;
             white <= '0;
             octave <= '0;
@@ -75,6 +75,20 @@ module keyboard_display #(
     logic [4:0] lane_key;
     assign lane_key = in_black_right ? white_key + 5'd1 : in_black_left ? white_key - 5'd1 : white_key;
 
+    // register the results of the counters so that they line up with the current pixel
+    logic [4:0] white_key_px = '0;
+    logic [4:0] lane_key_px = '0;
+    logic in_black_px = 1'b0;
+    logic on_keyboard_px = 1'b0;
+    logic key_edge_px = 1'b0;
+    always_ff @(posedge clk) begin
+        white_key_px <= white_key;
+        lane_key_px <= lane_key;
+        in_black_px <= in_black;
+        on_keyboard_px <= on_keyboard;
+        key_edge_px <= (white_cnt == 0); // first pixel of a white key
+    end
+
     logic [5:0] WHITE = 6'b111111;
     logic [5:0] BLACK = 6'b000000;
     logic [5:0] GRAY = 6'b010101;
@@ -112,16 +126,17 @@ module keyboard_display #(
     logic [5:0] rgb_next;
     logic [4:0] keyboard_key; // key drawn at this pizel in the keboard area
     logic keyboard_black; // that key is a black key
-    logic stream_lane; // pixel is inside a lane
-    assign keyboard_black = in_black && (row < BLACK_H);
-    assign keyboard_key = keyboard_black ? lane_key : white_key;
-    assign stream_lane = on_keyboard && (in_black ? ((in_black_right && white_cnt > W - BW_HALF) || (in_black_left && white_cnt < BW_HALF - 1)) : (white_cnt >= 2 && white_cnt < W - 2));
+    logic stream_black; // pixel that is covered by a held black key
+    assign keyboard_black = in_black_px && (row < BLACK_H);
+    assign keyboard_key = keyboard_black ? lane_key_px : white_key_px;
+    // streams have the same shape as the keys 
+    assign stream_black = in_black_px && history[lane_key_px];
 
     // one color per key, and a darker shade for a pressed key
     logic [4:0] draw_key;
     logic [5:0] color; // this key's color
     logic [5:0] color_dark; // darker shade for a pressed key
-    assign draw_key = (row < KEY_H) ? keyboard_key : lane_key;
+    assign draw_key = (row < KEY_H) ? keyboard_key : (stream_black ? lane_key_px : white_key_px);
     always_comb begin
         case (draw_key) // formatted as RRGGBB
             5'd0: color = 6'b110000; // red
@@ -160,18 +175,22 @@ module keyboard_display #(
         if (!valid) 
             rgb_next = BLACK; // must be off during blanking
         else if (row < KEY_H) begin // keyboard building
-            if (!on_keyboard) 
+            if (!on_keyboard_px) 
                 rgb_next = BLACK; // margins
             else if (keyboard_black)
                 rgb_next = held[keyboard_key] ? color_dark : BLACK;
-            else if (white_cnt == 0 || row == KEY_H - 1)
+            else if (key_edge_px || row == KEY_H - 1)
                 rgb_next = GRAY; // border that sits between white keys or bottom edge
             else
                 rgb_next = held[keyboard_key] ? color_dark : WHITE;
         end
         else begin // streams of color down
-            if (stream_lane && history[lane_key])
-                rgb_next = color;
+            if (!on_keyboard_px)
+                rgb_next = BLACK; // margins
+            else if (stream_black) 
+                rgb_next = color; // black key's stream (on top)
+            else if (history[white_key_px] && !key_edge_px)
+                rgb_next = color; // white key's stream 
             else
                 rgb_next = BLACK;
         end
