@@ -17,7 +17,7 @@ A MIDI keyboard sends notes to the FPGA, which plays the matching tone on a spea
 | `5-buttons` | Five-button prototype. Buttons replace the MIDI keyboard, with a tone generator and looper. Used to as placeholder for demo when sharing the MIDI keyboard with another group. |
 | `looper` | Development of the record and loop feature. |
 | `keyboard-vga` | VGA output and on-screen keyboard with the falling-note waterfall. |
-| `multiple-inputs-to-speaker` | come back to... |
+| `multiple-inputs-to-speaker` | Working branch when we all coded together. This had our initial ideas for connecting multiple inputs to a speaker. All other branches built off this. |
  
  
 ## Team
