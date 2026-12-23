@@ -3,8 +3,8 @@
 module looper #(
     parameter N_CH = 1,  // number of channels 
     parameter FAST_BITS = 19, // 48 MHz / 2^19 = 91.6 samples per second
-    parameter ADDR_WIDTH = 9   // 2^9 = 512 samples = 5.6 s loop
-) (
+    parameter ADDR_WIDTH = 14   // 2^14 = 16,384 samples = 2.98 min loop
+    ) (
     input logic clk,  
     input logic rec,
     input logic [N_CH-1:0] btn, 
