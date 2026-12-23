@@ -1,5 +1,5 @@
 # MIDI Synthesizer, Looper, and VGA Keyboard Display
-### Group: ___
+### Group: ShortCircuits
 A MIDI synthesizer, looper, and VGA visualizer built in SystemVerilog for the UPduino 3.1. This is our ES4 final project.
 
 
@@ -13,7 +13,7 @@ A MIDI keyboard sends notes to the FPGA, which plays the matching tone on a spea
  
 | Branch | What is in it |
 |---|---|
-| `main` | TBD...we should update this so vga-keyboard is pushed here... |
+| `main` | The original working prototype, where we had the looper and a single button working. Saved in main for reference when working on expansion. |
 | `5-buttons` | Five-button prototype. Buttons replace the MIDI keyboard, with a tone generator and looper. Used to as placeholder for demo when sharing the MIDI keyboard with another group. |
 | `looper` | Development of the record and loop feature. |
 | `keyboard-vga` | VGA output and on-screen keyboard with the falling-note waterfall. |
