@@ -4,7 +4,7 @@
 module looper #(
     parameter N_CH = 8,  // number of channels 
     parameter FAST_BITS = 19, // 48 MHz / 2^19 = 91.6 samples per second
-    parameter ADDR_WIDTH = 9   // 2^9 = 512 samples = 5.6 s loop
+    parameter ADDR_WIDTH = 14   // 2^14 = 16,384 samples = 179 s (about 3 min), fixed by loop_ram
 ) (
     input logic clk,  
     input logic rec,
@@ -23,6 +23,7 @@ module looper #(
     logic [ADDR_WIDTH-1:0] sample_counter = '0; // current RAM address
     logic [ADDR_WIDTH-1:0] length = '0; // length of the reco// looper: hold rec to record, release rec to loop the take forever
     logic rec_prev = 1'b0; // record button at the last tick 
+    logic has_take = 1'b0; // 1 once a take exists
 
     // register to compare this ahead of time, which will be fine with timing because sample_counter only changes on a tick
     logic at_end = 1'b0;
@@ -36,6 +37,7 @@ module looper #(
                 sample_counter <= '0;                     
             else if (!rec && rec_prev) begin
                 length <= sample_counter;
+                has_take <= 1'b1;
                 sample_counter <= '0;
             end   
             else if (!rec && at_end)
@@ -48,21 +50,16 @@ module looper #(
     //RAM
     //play back at this address
     logic [N_CH-1:0] r_data;
-    // dual-port RAM 
-    ramdp #(                                         
-        .WORD_SIZE(N_CH),                          
-        .N_WORDS(2**ADDR_WIDTH),                  
-        .ADDR_WIDTH(ADDR_WIDTH)                     
-    ) ram (                                          
-        .clk(clk),                                   
-        .r_addr(sample_counter), // read the current sample
-        .r_data(r_data), // recorded note comes out here
-        .w_addr(sample_counter), // write back to the same sample
+    // SPRAM, because 16,384 x 33 bits does not fit in the 30 block RAMs
+    loop_ram ram (
+        .clk(clk),
+        .addr(sample_counter), // same address for recording and playback
         .w_data(btn), // fresh take while recording
-        .w_enable(rec_prev) // write once per sample
-    );                          
-        
-    assign loop = rec_prev ? '0 : r_data; // the recording (silent while recording)
+        .w_enable(rec_prev), // write while recording, read otherwise
+        .r_data(r_data) // recorded note comes out here
+    );
+
+    assign loop = (rec_prev || !has_take) ? '0 : r_data; // the recording 
     assign notes = btn[N_CH-1] ? btn : loop; // live input wins over the recording
 
 endmodule // end of looper                                                                 
